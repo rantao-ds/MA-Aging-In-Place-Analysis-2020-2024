@@ -144,7 +144,7 @@
 ### Map #5
 
 
-<img width="850" alt="argis_map_5_updated" src="https://github.com/user-attachments/assets/2e1563c1-804a-4221-8a2a-b6fc0168b777" />
+<img width="850" alt="argis_map_5_updated" src="https://github.com/user-attachments/assets/8aabdc27-7936-46fb-bad3-0c096cd93f8b" />
 
 
 
