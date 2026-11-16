@@ -1,4 +1,5 @@
-# MA-Aging-In-Place-Analysis-2020-2024
+
+
 
 ### Why This Project
 
@@ -91,14 +92,14 @@
 
 ### Person's Financial Security (F)
 
-**1. Overview of Public Beneficiary**
+**1. Public Benefits Coverage**
 
 
 <img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/4ba857df-4639-4f90-bb14-98857e577e3f" />
 
 
 
-**2. Low-Income & Support Reliance**
+**2. Low-Income & Family Support**
 
 
 <img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/b8e02a76-6273-407c-b371-4095c087c1ab" />
@@ -120,21 +121,41 @@
 
 ## ArcGIS Mapping 
 
-### Map #1 
+### Map #1  
 
-
+<img width="850" alt="argis_map_1" src="https://github.com/user-attachments/assets/5b595b18-85c0-423f-a596-523678461a62" />
 
 
 ### Map #2
 
+<img width="850" alt="argis_map_2" src="https://github.com/user-attachments/assets/4faaaf73-3a79-4df7-92bf-51ad0d9ee77e" />
+
 
 ### Map #3
+
+<img width="850" alt="argis_map_3" src="https://github.com/user-attachments/assets/d226b371-4ccb-41e8-a72b-416926118bd4" />
 
 
 ### Map #4
 
+<img width="850" alt="argis_map_4" src="https://github.com/user-attachments/assets/20ce8af7-0093-4adc-be54-948dafb0a2d6" />
+
+
+### Map #5
+
+
+<img width="850" alt="argis_map_5_updated" src="https://github.com/user-attachments/assets/2e1563c1-804a-4221-8a2a-b6fc0168b777" />
 
 
 
 ## Conclusion
+
+
+
+
+
+
+
+
+
 
