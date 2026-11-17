@@ -1,10 +1,13 @@
 # Aging in Place: MA Older Adult Person-Environment Fit Analysis (2020-2024)
-
+An analysis of how environmental factors and physical capabilities interact to influence the potential for aging in place among older adults aged 65 and above in Massachusetts, using 2024 ACS 5-year estimates with R and ArcGIS.
 
 
 ### Why This Project
-'Aging in Place' is the most interest topic I would like to explore. Not only because of the pressure of the older population 
+*Aging in Place* has always been one of my favorite topics to explore. Not only because of the growing pressure associated with an aging population, but also because older adults are among the most vulnerable groups in society and face tremendous challenges in maintaining independent living due to age-related physical limitations. 
 
+During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's insights into addressing environmental barriers through home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, whether within one's home or across urban spaces, can better support older adults in maintaining their independence despite age-related physical limitations. 
+
+Through this project, I apply Lawton's Person–Environment (P–E) Fit framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
 
 
 ### Technical Highlights
@@ -23,6 +26,10 @@
 ## Data
 
 
+
+
+
+
 ## Exploratory Data Analysis (EDA)
 
 ### Demographic Overview
@@ -38,7 +45,7 @@
 
 
 
-### Environment (E)
+### Environmental Factors (E)
 
 
 **1. Primary Living Setting (Independency)**
@@ -57,7 +64,7 @@
 
 
 
-### Person's Functional Capacity (P)
+### Personal Functional Capacity (P)
 
  **1. Overall of Functional Limitations**
 
@@ -77,7 +84,7 @@
 
 
 
-### Person's Functional Capacity (P) * Environment (E)
+### Personal Functional Capacity (P) * Environmental Factors (E)
 
 
 **1. ADL Limitations * Housing Teunre**
@@ -94,7 +101,7 @@
 
 
 
-### Person's Financial Security (F)
+### Personal Financial Security (F)
 
 **1. Public Benefits Coverage**
 
@@ -110,14 +117,14 @@
 
 
 
-**3. Person's Functional Capacity (P) * Person's Financial Security (F)**
+**3. Personal Functional Capacity (P) * Person's Financial Security (F)**
 
 
 <img width="850" alt="f3_fp" src="https://github.com/user-attachments/assets/83817e19-c157-4f07-911b-78df0a65f17f" />
 
 
 
-**4. Person's Functional Capacity (P) * Environment (E) * Person's Financial Security (F)**
+**4. Personal Functional Capacity (P) * Environmental Factors (E) * Person's Financial Security (F)**
 
 
 <img width="850" alt="f4_f*p*e" src="https://github.com/user-attachments/assets/6d33c0c5-0443-4da8-8fa8-558b4aa2551b" />
