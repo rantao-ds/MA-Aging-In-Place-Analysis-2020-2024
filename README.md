@@ -1,5 +1,5 @@
-# MA-Aging-In-Place-Analysis-2020-2024
-Exploratory and spatial analysis of Seattle Airbnb short-term and long-term rental patterns (2021–2023) using R and ArcGIS.
+# Aging in Place: MA Older Adult Person-Environment Fit Analysis (2020-2024)
+
 
 
 ### Why This Project
