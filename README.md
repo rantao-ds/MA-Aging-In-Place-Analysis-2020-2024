@@ -46,10 +46,61 @@ GIS data:
 
 > U.S. Department of Housing and Urban Development. HUD Section 202 Properties [web map]. HUD Open Data. Created December 20, 2019; updated October 26, 2026. https://hudgis-hud.opendata.arcgis.com/datasets/HUD::hud-section-202-properties/about
 
-Raw ACS/IPUMS data files are not included in this repository and can be obtained by registering through IPUMS USA/NHGIS and downloading the corresponding ACS 5-year samples. For detailed information on variable selection and definitions, please refer to the codebook
+Raw ACS/IPUMS data files are not included in this repository and can be obtained by registering through IPUMS USA/NHGIS and downloading the corresponding ACS 5-year samples. For detailed information on variable selection and definitions, please refer to [Code Book](https://github.com/user-attachments/files/35005924/code_14.pdf).
 
 
+### Data Wrangling 
 
+After restricting the dataset to individuals aged 65 and above, the final sample includes 76,899 observations for descriptive and spatial analysis. To explore differences in how generational cohorts respond to the P-E Fit framework, the dataset is categorized into three groups based on year of birth: **Greatest Generation (1900–1926)**, **Silent Generation (1927–1945)**, and **Baby Boomers (1946–1964)** for descriptive analysis.
+
+As the analysis centers on E (environmental factors) and P (personal physical capabilities), the following variables are being categoried and engineered: 
+
+
+* E (environmental factors)
+
+  - community_dwelling: combining `OWNERSHP` and `GQ` to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group quarters.
+ 
+  - housing_tenure: representing `OWNERSHPD`, indicating homeownership and rental status among older adults living in community-based housing, including Owner (No Mortgage), Owner (With                       Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent). Group Quarters / Institutions observations are assigned NA.
+ 
+  - living_arrangement: combining the derived household size variable (`n_hh`), relationship to the household head (RELATE), and group-quarter status (GQ) to categorize older adults'                              living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling, Lives with Older                            Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
+
+
+* P (personal physical capabilities)
+
+  - has_adl: combining two variables, `DIFFCARE` and `DIFFPHYS`, indicating limitations in self-care and basic physical mobility.
+
+  - has_iadl: representing the variable `DIFFMOB`, indicating limitations in performing basic activities outside the home independently. 
+
+  - has_cognitive: representing the variable `DIFFREM`, indicating difficulties with memory and cognitive functioning.
+
+  - has_sensory: combining two variables, `DIFFEYE` and `DIFFHEAR`, indicating limitations in vision and hearing.
+
+  - n_physical_limitations: counting the number of age-related physical limitation categories for each observation.
+
+
+In addition to P and E, I also included F (Personal Financial Security) to identify older adults with low incomes and examine their reliance on public assistance programs and services. 
+
+* F (Personal Financial Security)
+  
+  - under_200_fpl: 
+ 
+  - snap_recipient:
+ 
+  - has_medicare:
+ 
+  - has_medicaid:
+ 
+  - has_pub_hovc:
+ 
+  - total_support_income:
+ 
+  - pct_support_income:
+ 
+  - support_level:
+ 
+  - family_income_support:
+ 
+  
 
 ## Exploratory Data Analysis (EDA)
 
