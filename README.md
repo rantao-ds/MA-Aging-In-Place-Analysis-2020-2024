@@ -7,7 +7,7 @@ An analysis of how environmental factors and physical capabilities interact to i
 
 During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's insights into addressing environmental barriers through home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, whether within one's home or across urban spaces, can better support older adults in maintaining their independence despite age-related physical limitations. 
 
-Through this project, I apply Lawton's Person–Environment (P–E) Fit framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
+For this project, I apply Lawton's Person–Environment (P–E) Fit framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
 
 
 ### Technical Highlights
@@ -25,7 +25,28 @@ Through this project, I apply Lawton's Person–Environment (P–E) Fit framewor
 
 ## Data
 
+The main data were retrieved from IPUMS USA using the **ACS 5-year datasets (2020–2024)**, restricted to Massachusetts.
 
+GIS data:
+
+- PUMA Boundaries: Retrieved from IPUMS NHGIS for the **ACS 5-Year Period (2020–2024)** and joined with the main dataset for spatial analysis.
+  
+- County Boundaries: Retrieved from the USA Census Counties layer in Esri Living Atlas to display county boundaries and names for geographic reference in map visualization.
+
+- HUD Section 202 Properties: Retrieved from HUD Open Data to identify the geographic locations and information about HUD Section 202 properties.
+
+
+**Data Source Citation:**
+
+> Steven Ruggles, Sarah Flood, Matthew Sobek, Daniel Backman, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, Renae Rodgers, Jonathan Schroeder, and Kari C.W. Williams. IPUMS USA: Version 16.0 [dataset]. Minneapolis, MN: IPUMS, 2025. https://doi.org/10.18128/D010.V16.0
+
+> Jonathan Schroeder, David Van Riper, Steven Manson, Grace Cooper, Zachary Krause, Tracy Kugler, Tsu Zhu, and Steven Ruggles. IPUMS National Historical Geographic Information System: Version 21.0 [dataset]. Minneapolis, MN: IPUMS. 2026. http://doi.org/10.18128/D050.V21.0
+
+> U.S. Census Bureau. 2023 TIGER/Line Shapefiles [geographic data]. Distributed through Esri Living Atlas, USA Census Counties layer. https://www.arcgis.com/home/item.html?id=14c5450526a8430298b2fa74da12c2f4
+
+> U.S. Department of Housing and Urban Development. HUD Section 202 Properties [web map]. HUD Open Data. Created December 20, 2019; updated October 26, 2026. https://hudgis-hud.opendata.arcgis.com/datasets/HUD::hud-section-202-properties/about
+
+Raw ACS/IPUMS data files are not included in this repository and can be obtained by registering through IPUMS USA/NHGIS and downloading the corresponding ACS 5-year samples. For detailed information on variable selection and definitions, please refer to the codebook
 
 
 
