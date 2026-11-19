@@ -110,15 +110,23 @@ In addition to P and E, I also included F (Personal Financial Security) to ident
 
 ## Exploratory Data Analysis (EDA)
 
+The goal of this exploratory analysis is to examine generational differences across physical capabilities (P), living environments (E), and financial security (F), and how their intersection impacts older adults' ability to age in place.
+
+
 ### Demographic Overview
 
 
 <img width="850" alt="overview1_sex_gen" src="https://github.com/user-attachments/assets/7481b126-9499-4273-8877-1df1d2b63083" />
 
 
+Overall, the sex difference among the state's older population is relatively modest (55.6% female vs. 44.4% male). This is largely because the population is dominated by Baby Boomers (53.4% female vs. 46.6% male) and the Silent Generation (59.7% female vs. 40.3% male), where proportions stay fairly close. With longer life expectancy, the sex distribution will likely remain stable and balanced.
+
+Interestingly, even though the oldest Baby Boomers turned 65 only about a decade ago, they already make up the majority of the state's older population. As more Boomers reach age 65 in the coming years, their share of the older adult population is expected to grow rapidly.
 
 
 <img width="850" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/4f3af189-6c78-4f10-87ac-7975d619fa2d" />
+
+
 
 
 
