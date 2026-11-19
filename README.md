@@ -51,21 +51,21 @@ Raw ACS/IPUMS data files are not included in this repository and can be obtained
 
 ### Data Wrangling 
 
-After restricting the dataset to individuals aged 65 and above, the final sample includes 76,899 observations for descriptive and spatial analysis. To explore differences in how generational cohorts respond to the P-E Fit framework, the dataset is categorized into three groups based on year of birth: **Greatest Generation (1900–1926)**, **Silent Generation (1927–1945)**, and **Baby Boomers (1946–1964)** for descriptive analysis.
+After restricting the dataset to individuals aged 65 and above, the final sample includes **76,899 observations** for descriptive and spatial analysis. To explore differences in how generational cohorts respond to the P-E Fit framework, the dataset is categorized into three groups based on year of birth: **Greatest Generation (1900–1926)**, **Silent Generation (1927–1945)**, and **Baby Boomers (1946–1964)** for descriptive analysis.
 
 As the analysis centers on E (environmental factors) and P (personal physical capabilities), the following variables are being categoried and engineered: 
 
 
-* E (environmental factors)
+* **E (Environmental Factors)**
 
   - community_dwelling: combining `OWNERSHP` and `GQ` to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group quarters.
  
-  - housing_tenure: representing `OWNERSHPD`, indicating homeownership and rental status among older adults living in community-based housing, including Owner (No Mortgage), Owner (With                       Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent). Group Quarters / Institutions observations are assigned NA.
+  - housing_tenure: representing `OWNERSHPD`, indicating homeownership and rental status among older adults living in community-based housing, including Owner (No Mortgage), Owner (With                       Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent).  Institution / Group Quarters observations are assigned NA.
  
-  - living_arrangement: combining the derived household size variable (`n_hh`), relationship to the household head (RELATE), and group-quarter status (GQ) to categorize older adults'                              living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling, Lives with Older                            Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
+  - living_arrangement: combining the derived household size variable (`n_hh`), relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older adults'                          living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling, Lives with                                 Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
 
 
-* P (personal physical capabilities)
+* **P (personal physical capabilities)**
 
   - has_adl: combining two variables, `DIFFCARE` and `DIFFPHYS`, indicating limitations in self-care and basic physical mobility.
 
@@ -75,32 +75,30 @@ As the analysis centers on E (environmental factors) and P (personal physical ca
 
   - has_sensory: combining two variables, `DIFFEYE` and `DIFFHEAR`, indicating limitations in vision and hearing.
 
-  - n_physical_limitations: counting the number of age-related physical limitation categories for each observation.
+  - n_physical_limitations: counting the number of limitation categories above (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
 
 
 In addition to P and E, I also included F (Personal Financial Security) to identify older adults with low incomes and examine their reliance on public assistance programs and services. 
 
-* F (Personal Financial Security)
+* **F (Personal Financial Security)**
   
-  - under_200_fpl: 
+  - under_200_fpl: representing the variable `POVERTY`, identifying older adults with family incomes below 200% of the federal poverty threshold.
  
-  - snap_recipient:
+  - snap_recipient: representing the variable `FOODSTMP`, identifying older adults who receive SNAP (food stamp) benefits.
  
-  - has_medicare:
+  - has_medicare: representing the variable `HINSCARE`, identifying older adults covered by Medicare.
  
-  - has_medicaid:
- 
-  - has_pub_hovc:
- 
-  - total_support_income:
- 
-  - pct_support_income:
- 
-  - support_level:
- 
-  - family_income_support:
- 
+  - has_medicaid: representing the variable `HINSCAID`, identifying older adults covered by Medicaid (MassHealth).
   
+  - total_support_income: summing four variables, `INCSS`, `INCWELFR`, `INCRETIR`,`INCSUPP`, to calculate the total amount of income older adults receive from Social Security, public                                assistance / welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
+    
+  - pct_support_income: representing the percentage of older adults’ total personal income (`INCTOT`) accounted for by `total_support_income`.
+ 
+  - support_level: categorizing `pct_support_income` into four groups based on percentage: "No Support (0%)", "Light Support (<30%)", "Moderate Support (30–70%)", and "High Support                                         (>70%)".
+ 
+  - family_income_support: representing whether older adults receive additional financial support from family members, based on whether family income (`FTOTINC`) exceeds their total                                    personal income (`INCTOT`). Institutional and group quarters observations are excluded and assigned `NA`.
+
+
 
 ## Exploratory Data Analysis (EDA)
 
