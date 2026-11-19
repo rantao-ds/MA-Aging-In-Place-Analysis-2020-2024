@@ -73,7 +73,7 @@ As the analysis centers on E (environmental factors) and P (personal physical ca
   - **`living_arrangement`**: combining the derived household size variable (`n_hh`), relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older                                  adults' living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling,                                    Lives with Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
 
 
-* **P (personal physical capabilities)**
+* **P (Personal Physical Capabilities)**
 
   - **`has_adl`**: combining two variables, `DIFFCARE` and `DIFFPHYS`, indicating limitations in self-care and basic physical mobility.
 
