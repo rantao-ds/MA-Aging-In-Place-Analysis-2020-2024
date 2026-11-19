@@ -1,13 +1,15 @@
 # Aging in Place: MA Older Adult Person-Environment Fit Analysis (2020-2024)
-An analysis of how environmental factors and physical capabilities interact to influence the potential for aging in place among older adults aged 65 and above in Massachusetts, using 2024 ACS 5-year estimates with R and ArcGIS.
+An analysis of how environmental factors and physical capabilities interact to influence the potential for aging in place among older adults (65+) in Massachusetts, using 2020–2024 ACS 5-year estimates with R and ArcGIS.
+
 
 
 ### Why This Project
-*Aging in Place* has always been one of my favorite topics to explore. Not only because of the growing pressure associated with an aging population, but also because older adults are among the most vulnerable groups in society and face tremendous challenges in maintaining independent living due to age-related physical limitations. 
+*Aging in Place* has always been one of my favorite topics to explore. This is not just because of the growing pressure of an aging population, but because older adults face real challenges staying independent as physical limitations arise.
 
-During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's insights into addressing environmental barriers through home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, whether within one's home or across urban spaces, can better support older adults in maintaining their independence despite age-related physical limitations. 
+During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's work on home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, whether within one's home or across urban spaces, can better support older adults in maintaining their independence.
 
-For this project, I apply Lawton's Person–Environment (P–E) Fit framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
+For this project, I apply this framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
+
 
 
 ### Technical Highlights
@@ -25,15 +27,15 @@ For this project, I apply Lawton's Person–Environment (P–E) Fit framework to
 
 ## Data
 
-The main data were retrieved from IPUMS USA using the **ACS 5-year datasets (2020–2024)**, restricted to Massachusetts.
+The main data was retrieved from **IPUMS USA** using the 2020–2024 ACS 5-year sample, restricted to Massachusetts.
 
 GIS data:
 
-- PUMA Boundaries: Retrieved from IPUMS NHGIS for the **ACS 5-Year Period (2020–2024)** and joined with the main dataset for spatial analysis.
+- PUMA Boundaries: Retrieved from **IPUMS NHGIS** for the 2020–2024 ACS 5-year period and joined with the main dataset for spatial analysis.
   
-- County Boundaries: Retrieved from the USA Census Counties layer in Esri Living Atlas to display county boundaries and names for geographic reference in map visualization.
+- County Boundaries: Retrieved from the *USA Census Counties* layer in **Esri Living Atlas** to provide geographic reference and boundary labels for map visualizations.
 
-- HUD Section 202 Properties: Retrieved from HUD Open Data to identify the geographic locations and information about HUD Section 202 properties.
+- HUD Section 202 Properties: Retrieved from **HUD Open Data** to map property locations and information.
 
 
 **Data Source Citation:**
@@ -51,52 +53,58 @@ Raw ACS/IPUMS data files are not included in this repository and can be obtained
 
 ### Data Wrangling 
 
-After restricting the dataset to individuals aged 65 and above, the final sample includes **76,899 observations** for descriptive and spatial analysis. To explore differences in how generational cohorts respond to the P-E Fit framework, the dataset is categorized into three groups based on year of birth: **Greatest Generation (1900–1926)**, **Silent Generation (1927–1945)**, and **Baby Boomers (1946–1964)** for descriptive analysis.
+After filtering the data to individuals aged 65 and older, the final sample includes **76,899 observations** for descriptive and spatial analysis. To explore generational differences within the P–E Fit framework, older adults were categorized into three cohorts based on birth year: 
 
-As the analysis centers on E (environmental factors) and P (personal physical capabilities), the following variables are being categoried and engineered: 
+* **Greatest Generation** (1900–1926)
 
+* **Silent Generation** (1927–1945)
+
+* **Baby Boomers** (1946–1964)
+
+
+As the analysis centers on E (environmental factors) and P (personal physical capabilities), the following variables were categorized and engineered:
 
 * **E (Environmental Factors)**
 
-  - community_dwelling: combining `OWNERSHP` and `GQ` to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group quarters.
- 
-  - housing_tenure: representing `OWNERSHPD`, indicating homeownership and rental status among older adults living in community-based housing, including Owner (No Mortgage), Owner (With                       Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent).  Institution / Group Quarters observations are assigned NA.
- 
-  - living_arrangement: combining the derived household size variable (`n_hh`), relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older adults'                          living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling, Lives with                                 Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
+  - **`community_dwelling`**: combining `OWNERSHP` and `GQ` to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group                                    quarters.
+    
+  - **`housing_tenure`**: representing `OWNERSHPD`, indicating homeownership and rental status among older adults living in community-based housing, including Owner (No Mortgage), Owner                             (With Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent).  Institution / Group Quarters observations are assigned NA.
+    
+  - **`living_arrangement`**: combining the derived household size variable (`n_hh`), relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older                                  adults' living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling,                                    Lives with Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
 
 
 * **P (personal physical capabilities)**
 
-  - has_adl: combining two variables, `DIFFCARE` and `DIFFPHYS`, indicating limitations in self-care and basic physical mobility.
+  - **`has_adl`**: combining two variables, `DIFFCARE` and `DIFFPHYS`, indicating limitations in self-care and basic physical mobility.
 
-  - has_iadl: representing the variable `DIFFMOB`, indicating limitations in performing basic activities outside the home independently. 
+  - **`has_iadl`**: representing the variable `DIFFMOB`, indicating limitations in performing basic activities outside the home independently. 
 
-  - has_cognitive: representing the variable `DIFFREM`, indicating difficulties with memory and cognitive functioning.
+  - **`has_cognitive`**: representing the variable `DIFFREM`, indicating difficulties with memory and cognitive functioning.
 
-  - has_sensory: combining two variables, `DIFFEYE` and `DIFFHEAR`, indicating limitations in vision and hearing.
+  - **`has_sensory`**: combining two variables, `DIFFEYE` and `DIFFHEAR`, indicating limitations in vision and hearing.
 
-  - n_physical_limitations: counting the number of limitation categories above (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
+  - **`n_physical_limitations`**: counting the number of limitation categories above (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
 
 
 In addition to P and E, I also included F (Personal Financial Security) to identify older adults with low incomes and examine their reliance on public assistance programs and services. 
 
 * **F (Personal Financial Security)**
   
-  - under_200_fpl: representing the variable `POVERTY`, identifying older adults with family incomes below 200% of the federal poverty threshold.
+  - **`under_200_fpl`**: representing the variable `POVERTY`, identifying older adults with family incomes below 200% of the federal poverty threshold.
  
-  - snap_recipient: representing the variable `FOODSTMP`, identifying older adults who receive SNAP (food stamp) benefits.
+  - **`snap_recipient`**: representing the variable `FOODSTMP`, identifying older adults who receive SNAP (food stamp) benefits.
  
-  - has_medicare: representing the variable `HINSCARE`, identifying older adults covered by Medicare.
+  - **`has_medicare`**: representing the variable `HINSCARE`, identifying older adults covered by Medicare.
  
-  - has_medicaid: representing the variable `HINSCAID`, identifying older adults covered by Medicaid (MassHealth).
+  - **`has_medicaid`**: representing the variable `HINSCAID`, identifying older adults covered by Medicaid (MassHealth).
   
-  - total_support_income: summing four variables, `INCSS`, `INCWELFR`, `INCRETIR`,`INCSUPP`, to calculate the total amount of income older adults receive from Social Security, public                                assistance / welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
+  - **`total_support_income`**: summing four variables, `INCSS`, `INCWELFR`, `INCRETIR`,`INCSUPP`, to calculate the total amount of income older adults receive from Social Security,                                       public assistance / welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
     
-  - pct_support_income: representing the percentage of older adults’ total personal income (`INCTOT`) accounted for by `total_support_income`.
+  - **`pct_support_income`**: representing the percentage of older adults’ total personal income (`INCTOT`) accounted for by `total_support_income`.
  
-  - support_level: categorizing `pct_support_income` into four groups based on percentage: "No Support (0%)", "Light Support (<30%)", "Moderate Support (30–70%)", and "High Support                                         (>70%)".
+  - **`support_level`**: categorizing `pct_support_income` into four groups based on percentage: "No Support (0%)", "Light Support (<30%)", "Moderate Support (30–70%)", and "High Support                           (>70%)".
  
-  - family_income_support: representing whether older adults receive additional financial support from family members, based on whether family income (`FTOTINC`) exceeds their total                                    personal income (`INCTOT`). Institutional and group quarters observations are excluded and assigned `NA`.
+  - **`family_income_support`**: representing whether older adults receive additional financial support from family members, based on whether family income (`FTOTINC`) exceeds their total                                  personal income (`INCTOT`). Institutional and group quarters observations are excluded and assigned `NA`.
 
 
 
