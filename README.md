@@ -6,10 +6,9 @@ An analysis of how environmental factors and physical capabilities interact to i
 ### Why This Project
 *Aging in Place* has always been one of my favorite topics to explore. This is not just because of the growing pressure of an aging population, but because older adults face real challenges staying independent as physical limitations arise.
 
-During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's work on home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, whether within one's home or across urban spaces, can better support older adults in maintaining their independence.
+During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's work on home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, from private residences to urban spaces, can better support older adults in maintaining their independence so they can stay in their homes and communities as long as possible.
 
 For this project, I apply this framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
-
 
 
 ### Technical Highlights
@@ -124,19 +123,28 @@ Overall, the sex difference among the state's older population is relatively mod
 Interestingly, even though the oldest Baby Boomers turned 65 only about a decade ago, they already make up the majority of the state's older population. As more Boomers reach age 65 in the coming years, their share of the older adult population is expected to grow rapidly.
 
 
-<img width="850" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/4f3af189-6c78-4f10-87ac-7975d619fa2d" />
 
 
+<img width="1300" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/8341a8ad-90bd-40df-9a54-d2be52dbc180" />
 
+Across both sexes, the proportion of married older adults steadily declines while widowhood rises sharply across generations, from Baby Boomers to the Greatest Generation. However, older men are consistently more likely than older women to be married with a spouse present, while women have substantially higher rates of widowhood across all three generational cohorts. This reflects a common pattern in later life, as men are more likely to remarry after losing a spouse, while women are more likely to remain widowed.
+
+Another interesting finding across all three cohorts is the share of divorced and never-married older adults. Women generally have slightly higher percentages of divorce and never-married status than men, although these differences are much smaller than the gaps seen in marriage and widowhood. Meanwhile, Baby Boomers have comparatively higher proportions of divorced and never-married individuals than older generations, reflecting changing attitudes toward marriage, divorce, and family structures.
+
+Overall, these patterns suggest that older women in Massachusetts may face greater challenges when aging in place, as higher rates of widowhood and divorce may increase their need for additional support in later life. Meanwhile, Baby Boomers' changing relationship patterns may also affect their ability to live independently as they age.
 
 
 
 ### Environmental Factors (E)
 
+This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** compares community-based housing with institutional settings and group quarters. Second, **Housing Stability** considers whether older adults can afford to stay in their homes over time. Third, **Social Support** looks at whether older adults live alone or with family members who can provide daily assistance.
+
 
 **1. Primary Living Setting (Independency)**
 
 <img width="850" alt="e1_dashboard_living_seting" src="https://github.com/user-attachments/assets/b2cbd5a0-3405-4896-94f9-ba89a28dcdca" />
+
+Across the state, the vast majority of older adults live in community settings, while only a small fraction reside in institutional settings or group quarters. Comparing cohorts, the proportion of seniors living in institutional settings or group quarters increases across generations, from Baby Boomers to the Greatest Generation, although community living remains the dominant arrangement for all three groups.
 
 
 **2. Housing Tenure (Stability)**
@@ -144,9 +152,20 @@ Interestingly, even though the oldest Baby Boomers turned 65 only about a decade
 <img width="850" alt="e2_dashboard_housingtenure" src="https://github.com/user-attachments/assets/e0a1faa2-4776-47d7-8718-ea3b04cbc308" />
 
 
+
+
+
+
 **3. Living Arrangement (Social Relationship)**
 
 <img width="850" alt="e3_dashboard_livinarrangment" src="https://github.com/user-attachments/assets/15891afa-383e-49ce-a841-b894b7f07f89" />
+
+
+
+
+
+
+
 
 
 
@@ -157,16 +176,35 @@ Interestingly, even though the oldest Baby Boomers turned 65 only about a decade
 <img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/61fa543a-945f-4354-8fe4-aadce61a315b" />
 
 
+
+
+
+
  **2. Average Number of Functional Limitations**
  
 
 <img width="850" alt="p3_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/e5d573a5-2b85-4364-b580-d474e22c3094" />
 
 
+
+
+
+
+
+
+
+
  **3. ADL Limitations & Sex**
 
 
 <img width="850" alt="p2_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/ba3a3660-e5ee-4155-81af-fd0f67dff658" />
+
+
+
+
+
+
+
 
 
 
