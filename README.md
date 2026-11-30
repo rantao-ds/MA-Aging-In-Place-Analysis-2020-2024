@@ -137,7 +137,7 @@ Overall, these patterns suggest that older women in Massachusetts may face great
 
 ### Environmental Factors (E)
 
-This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** compares community-based housing with institutional settings and group quarters. Second, **Housing Stability** considers whether older adults can afford to stay in their homes over time. Third, **Social Support** looks at whether older adults live alone or with family members who can provide daily assistance.
+This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** compares community-based housing with institutional settings and group quarters. Second, **Housing Stability** considers whether older adults can afford to stay in their homes over time. Third, **Household Support** looks at whether older adults live alone or with family members who can provide daily assistance.
 
 
 **1. Primary Living Setting (Independency)**
@@ -158,9 +158,11 @@ For Baby Boomers, the gap is much narrower, with nearly as many still paying a m
 Nearly all renters pay cash rent, and the share of renters rises steadily across older cohorts, reaching about 30% among the Greatest Generation. At the same time, the share living in institutional settings or group quarters jumps dramatically, rising from 1.8% among Baby Boomers to 17.7% in the Greatest Generation, largely driven by age-related health conditions and physical limitations.
 
 
-**3. Living Arrangement (Social Relationship)**
+**3. Living Arrangements (Household Support)**
 
-<img width="850" alt="e3_dashboard_livinarrangment" src="https://github.com/user-attachments/assets/15891afa-383e-49ce-a841-b894b7f07f89" />
+
+<img width="850" alt="e3_dashboard_livinarrangment" src="https://github.com/user-attachments/assets/140c4dab-6552-4cc5-9146-ebe6a5e22a13" />
+
 
 Across the state, over a quarter of all older adults live alone (27.4%). Comparing cohorts, this share rises considerably from 23.6% among Baby Boomers to 46.3% among the Greatest Generation, meaning nearly half of the oldest cohort lives alone. When combining those living alone with those residing in institutional settings or group quarters, the proportion increases from 25.4% among Baby Boomers to 64.0% among the Greatest Generation.
 
@@ -203,7 +205,7 @@ Among Massachusetts older adults with ADL difficulties, women account for nearly
 
 ### Personal Functional Capacity (P) * Environmental Factors (E)
 
-This section explores how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* shapes older adults' ability to stay in their homes and live independently. Environmental press primarily centers on Housing Tenure (Residential Stability) and Living Arrangement (Social Relationship).
+This section explores how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* shapes older adults' ability to stay in their homes and live independently. Environmental press primarily centers on Housing Tenure (Residential Stability) and Living Arrangements (Household Support).
 
 
 **1. ADL Limitations * Housing Teunre**
@@ -217,7 +219,7 @@ Among Baby Boomers, over a quarter of cash renters (27.1%) report ADL limitation
 
 
 
-**2. ADL Limitations * Living Arrangement**
+**2. ADL Limitations * Living Arrangements**
 
 
 <img width="850" alt="pe2_arrangement" src="https://github.com/user-attachments/assets/d5d077a3-1b2c-43a5-9888-4c9361e0defe" />
@@ -229,7 +231,7 @@ A notable shift occurs in the Greatest Generation, where the highest rates of AD
 
 ### Personal Financial Security (F)
 
-This section provides an additional analysis of *Personal Financial Security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. It also examines how low-income status interacts with *Personal Physical Capabilities (P)* and *Environmental Factors (E)* to shape aging-in-place conditions.
+This section provides an additional analysis of *Personal Financial Security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. It also examines how low-income status interacts with *Personal Physical Capabilities (P)* and *Environmental Factors (E)* to shape Aging in Place conditions.
 
 
 **1. Public Benefit Coverage & Enrollment**
