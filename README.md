@@ -177,9 +177,9 @@ This section explores *Personal Physical Capabilities* by examining four major a
 
 <img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/61fa543a-945f-4354-8fe4-aadce61a315b" />
 
-Across all three generational cohorts, ADL limitations are the most prevalent functional challenge among older adults in Massachusetts. Difficulties with self-care and physical mobility can increase the need for daily assistance and supportive care, potentially contributing to the higher prevalence of institutional living among the state's oldest cohort.
-xxxx
+Across all three generational cohorts, ADL limitations are the most prevalent functional challenge among older adults in Massachusetts. The share of older adults reporting ADL limitations differs substantially across cohorts, at 13.8% for Baby Boomers, 34.1% for the Silent Generation, and 69.3% for the Greatest Generation.
 
+Notably, in the Greatest Generation, the shares of older adults with ADL (69.3%) and IADL limitations (62.6%) both exceed those without these difficulties. In contrast, the vast majority of Baby Boomers and Silent Generation older adults do not report these difficulties. Because aging in place depends heavily on the ability to maintain independence in self-care and mobility at home, the remainder of this analysis focuses primarily on ADL limitations and the total number of functional limitations.
 
 
 
@@ -229,7 +229,7 @@ A notable shift occurs in the Greatest Generation, where the highest rates of AD
 
 ### Personal Financial Security (F)
 
-This section is additional analysis apart from 
+This section provides an additional analysis of *personal financial security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. It also examines how low-income status interacts with personal physical capabilities (P) and environmental factors (E) to shape aging-in-place conditions.
 
 
 **1. Public Benefits Coverage**
@@ -248,7 +248,11 @@ In terms of broader public coverage, dual eligibility for Medicare and Medicaid 
 <img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/b8e02a76-6273-407c-b371-4095c087c1ab" />
 
 
+While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the federal poverty line (FPL), this share is higher in the Silent Generation (28.2%) and reaches nearly one in three (32.8%) in the Greatest Generation.
 
+Among older adults living in households below 200% FPL, those whose support income accounts for more than 70% of their personal income and who have no additional family financial support make up the largest group across all three cohorts. This group represents 48.5% of low-income Baby Boomers, 60.1% of the Silent Generation, and 70.7% of the Greatest Generation.
+
+From a family financial cushion perspective, more than a quarter of older adults living in households below 200% FPL in the Baby Boomer and Silent Generation cohorts have additional family income (37.1% and 31.2%, respectively), across all support-income categories. However, this share drops sharply to just 13.9% among older adults in the Greatest Generation.
 
 
 
@@ -257,12 +261,26 @@ In terms of broader public coverage, dual eligibility for Medicare and Medicaid 
 
 <img width="850" alt="f3_fp" src="https://github.com/user-attachments/assets/83817e19-c157-4f07-911b-78df0a65f17f" />
 
+Among community-dwelling older adults living in households below 200% FPL and relying heavily on public support income (more than 70% of personal income), functional limitations are generally more pronounced than statewide cohort averages, particularly for Baby Boomers.
+
+Among Baby Boomers, 13.8% of the statewide cohort report ADL limitations, compared with 29.4% in the low-income group. The average number of functional limitations is also considerably higher in this group, at 0.75, compared with statewide gender-specific averages of 0.37–0.39.
+
+The difference is smaller in the Silent Generation. While 34.1% of the statewide cohort report ADL limitations, the share reaches 38.7% in the low-income group. The average number of functional limitations is 1.11, slightly above the statewide gender-specific averages of 0.91–1.09.
+
+The pattern shifts in the Greatest Generation. The share reporting ADL limitations is lower in the low-income group (64.4%) than in the statewide cohort (69.3%). The average number of functional limitations, at 1.95, also falls within the statewide gender-specific range of 1.88–2.24. This difference may partly reflect the restriction to community-dwelling older adults, which excludes those in institutional settings, where functional limitations are more common.
 
 
 **4. Personal Functional Capacity (P) * Environmental Factors (E) * Person's Financial Security (F)**
 
 
 <img width="850" alt="f4_f*p*e" src="https://github.com/user-attachments/assets/6d33c0c5-0443-4da8-8fa8-558b4aa2551b" />
+
+
+Among community-dwelling older adults living in households below 200% FPL, relying heavily on public support income (more than 70% of personal income), and reporting ADL limitations, renters and those living alone make up the largest shares across all three cohorts. However, the patterns differ between housing tenure and living arrangements.
+
+In terms of housing tenure, just over a quarter of Baby Boomers in this group are homeowners, regardless of mortgage status. This share is higher in the Silent and Greatest Generations, reaching 39.3% and 43.6%, respectively. Despite higher homeownership among older cohorts, renters remain the dominant group across all three generations, particularly among Baby Boomers.
+
+Living arrangements show a different pattern. Among Baby Boomers and the Silent Generation, approximately 63% to 66% live alone, while a notable share continue to live with family members or others. The share living alone is considerably higher in the Greatest Generation, reaching 81.5%, while only a small fraction live with family members or others.
 
 
 ## ArcGIS Mapping 
