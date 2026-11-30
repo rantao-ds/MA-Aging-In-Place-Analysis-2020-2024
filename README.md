@@ -203,7 +203,7 @@ Among Massachusetts older adults with ADL difficulties, women account for nearly
 
 ### Personal Functional Capacity (P) * Environmental Factors (E)
 
-This section explores how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* shapes older adults' ability to stay in their homes and live independently. Environmental press primarily centers on housing tenure (residential stability) and living arrangements (social relationships).
+This section explores how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* shapes older adults' ability to stay in their homes and live independently. Environmental press primarily centers on Housing Tenure (Residential Stability) and Living Arrangement (Social Relationship).
 
 
 **1. ADL Limitations * Housing Teunre**
@@ -229,13 +229,13 @@ A notable shift occurs in the Greatest Generation, where the highest rates of AD
 
 ### Personal Financial Security (F)
 
-This section provides an additional analysis of *personal financial security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. It also examines how low-income status interacts with personal physical capabilities (P) and environmental factors (E) to shape aging-in-place conditions.
+This section provides an additional analysis of *Personal Financial Security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. It also examines how low-income status interacts with *Personal Physical Capabilities (P)* and *Environmental Factors (E)* to shape aging-in-place conditions.
 
 
-**1. Public Benefits Coverage**
+**1. Public Benefit Coverage & Enrollment**
 
 
-<img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/4ba857df-4639-4f90-bb14-98857e577e3f" />
+<img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/ea8360e0-f64a-4e20-a102-24a2e9be1952" />
 
 Across the state, the vast majority of older adults in all three cohorts rely on Medicare alone (66%–71%), while only a small minority receive no public assistance at all.
 
@@ -245,7 +245,7 @@ In terms of broader public coverage, dual eligibility for Medicare and Medicaid 
 **2. Low-Income & Family Support**
 
 
-<img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/b8e02a76-6273-407c-b371-4095c087c1ab" />
+<img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/66dc61bb-a4ca-44b3-bb21-7a5a364000c0" />
 
 
 While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the federal poverty line (FPL), this share is higher in the Silent Generation (28.2%) and reaches nearly one in three (32.8%) in the Greatest Generation.
@@ -256,7 +256,7 @@ From a family financial cushion perspective, more than a quarter of older adults
 
 
 
-**3. Personal Functional Capacity (P) * Person's Financial Security (F)**
+**3. Personal Functional Capacity (P) * Personal Financial Security (F)**
 
 
 <img width="850" alt="f3_fp" src="https://github.com/user-attachments/assets/83817e19-c157-4f07-911b-78df0a65f17f" />
@@ -270,10 +270,11 @@ The difference is smaller in the Silent Generation. While 34.1% of the statewide
 The pattern shifts in the Greatest Generation. The share reporting ADL limitations is lower in the low-income group (64.4%) than in the statewide cohort (69.3%). The average number of functional limitations, at 1.95, also falls within the statewide gender-specific range of 1.88–2.24. This difference may partly reflect the restriction to community-dwelling older adults, which excludes those in institutional settings, where functional limitations are more common.
 
 
-**4. Personal Functional Capacity (P) * Environmental Factors (E) * Person's Financial Security (F)**
+**4. Personal Functional Capacity (P) * Environmental Factors (E) * Personal Financial Security (F)**
 
 
-<img width="850" alt="f4_f*p*e" src="https://github.com/user-attachments/assets/6d33c0c5-0443-4da8-8fa8-558b4aa2551b" />
+<img width="850" alt="f4_f*p*e" src="https://github.com/user-attachments/assets/8c876bb5-cc9f-4c1b-ac96-76aa44885a93" />
+
 
 
 Among community-dwelling older adults living in households below 200% FPL, relying heavily on public support income (more than 70% of personal income), and reporting ADL limitations, renters and those living alone make up the largest shares across all three cohorts. However, the patterns differ between housing tenure and living arrangements.
