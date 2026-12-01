@@ -109,8 +109,7 @@ In addition to P and E, I also included F (Personal Financial Security) to ident
 
 ## Exploratory Data Analysis (EDA)
 
-The goal of this exploratory analysis is to examine generational differences across physical capabilities (P), living environments (E), and financial security (F), and how their intersection impacts older adults' ability to age in place.
-
+The goal of this exploratory analysis is to examine generational differences across **Environmental Factors (E)**, **Personal Functional Capacity (P)**, and **Personal Financial Security (F)**, as well as how these dimensions intersect to shape older adults' ability to age in place.
 
 ### Demographic Overview
 
@@ -299,19 +298,28 @@ Living arrangements show a different pattern. Among Baby Boomers and the Silent 
 
 ## ArcGIS Mapping 
 
+The spatial analysis illustrates the geographic distribution of older adults across Massachusetts, identifies areas with more vulnerable older populations, and examines their housing tenure. It also explores the spatial relationship between older renters living alone with ADL limitations and the occupancy rates of HUD Section 202 Supportive Housing properties.
+
 ### Map #1  
 
 <img width="850" alt="argis_map_1" src="https://github.com/user-attachments/assets/5b595b18-85c0-423f-a596-523678461a62" />
+
+The first map illustrates the overall distribution of the population aged 65 and older across Massachusetts. While the number of older adults varies across geographic areas, the map shows that the 65+ population is widely distributed throughout the state, rather than concentrated solely in Suffolk County, which has the state's highest overall population density. Instead, larger concentrations appear in several counties across different parts of the state, including Berkshire, Essex, and Barnstable Counties.
 
 
 ### Map #2
 
 <img width="850" alt="argis_map_2" src="https://github.com/user-attachments/assets/4faaaf73-3a79-4df7-92bf-51ad0d9ee77e" />
 
+The second map compares the spatial distribution of older adults living alone by housing tenure, highlighting whether homeownership or renting is the predominant category across different areas of Massachusetts. The map shows that older adults living alone in owned homes are widely distributed throughout the state and represent the predominant group in most areas. This pattern is particularly pronounced in Franklin, Middlesex, Plymouth, Barnstable, Dukes, and Nantucket Counties, where the share of older adults living alone in owned homes exceeds 70% in several areas. In contrast, older adults living alone in rented homes are the predominant group in Suffolk County and parts of Essex County. The widespread predominance of homeownership across most counties likely reflects the fact that most older adults in Massachusetts are homeowners.
+
 
 ### Map #3
 
 <img width="850" alt="argis_map_3" src="https://github.com/user-attachments/assets/d226b371-4ccb-41e8-a72b-416926118bd4" />
+
+The third map also compares the spatial distribution of older adults living alone by housing tenure, but focuses specifically on those reporting ADL limitations. Interestingly, the spatial pattern shifts toward renters. Although most older adults in Massachusetts are homeowners, renters aged 65 and older living alone with ADL limitations are the predominant group across many areas of the state, with particularly strong predominance in parts of Hampden, Essex, and Suffolk Counties. Even in areas with lighter yellow shades, renters remain the predominant group, although the strength of their predominance varies geographically. In contrast, areas where homeowners are the predominant group show less widespread and generally weaker predominance than in the previous map. These areas are mainly found in parts of Essex County and the coastal areas of Barnstable, Dukes, and Nantucket Counties. This spatial pattern is consistent with the P × E × F analysis, which found that renters make up the largest share of community-dwelling older adults living in households below 200% FPL, relying heavily on public support income, and reporting ADL limitations across all three generational cohorts.
+
 
 
 ### Map #4
@@ -319,10 +327,29 @@ Living arrangements show a different pattern. Among Baby Boomers and the Silent 
 <img width="850" alt="argis_map_4" src="https://github.com/user-attachments/assets/20ce8af7-0093-4adc-be54-948dafb0a2d6" />
 
 
+The fourth map presents the spatial distribution of HUD Section 202 Supportive Housing properties, focusing on the relationship between the supply of total units and total assisted units. This analysis builds on the previous map's finding that renters are the predominant group among older adults living alone with ADL limitations. HUD Section 202 is the only federal housing program exclusively designed to provide affordable supportive housing for older adults.
+
+In the map, dark brown represents areas where Section 202 properties have a high supply of both total units and assisted units. Blue represents areas with a high supply of total units but a low supply of assisted units. Orange represents areas with a low supply of total units but a high proportion of assisted units relative to total units. Finally, cream represents areas with a low supply of both total units and assisted units.
+
+As illustrated in the map, different patterns of Section 202 housing supply are distributed throughout the state. However, areas with high supplies of both total units and assisted units are found only in parts of Berkshire, Hampden, Suffolk, and Bristol Counties. In contrast, large areas of the map are shaded cream, indicating relatively low supplies of both total units and assisted units.
+
+
+As illustrated in map, the different pattern of supply distributes throughout the state but the high supply on both high on total units and total assisted units only found in areas in Berkshire, Hampden, Suffolk, and Bistol county, while large areas on the map presents with cream shade, low supply both on total units and total assisted living. Another intersting spaitally finding is that the areas with orange shade on the maps show lighter shades of orange, indicating comparing lower supply in the total units offer but compare high number of asssited unite offering in the property. In constrast, the blues shade on the map show two patterns. The daker shape on the southern part of Worcester county and Barnstable, Dukes, and Nantucket county in costal areas indicatding a high supply on total units with a comparable higher assisted units in those property. For Lighter blue shades in the areas of Middlesex and Suffolk county are expected have high supply on total unites but comparable lower supply of assisted unit in the house. 
+
+
+
+
+
+
 ### Map #5
 
 
 <img width="850" alt="argis_map_5_updated" src="https://github.com/user-attachments/assets/8aabdc27-7936-46fb-bad3-0c096cd93f8b" />
+
+
+
+
+
 
 
 
