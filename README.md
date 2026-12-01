@@ -125,7 +125,9 @@ Interestingly, even though the oldest Baby Boomers turned 65 only about a decade
 
 
 
-<img width="1300" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/8341a8ad-90bd-40df-9a54-d2be52dbc180" />
+<img width="1300" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/57df2812-a96f-46f1-935e-070cd8cce004" />
+
+
 
 Across both sexes, the proportion of married older adults steadily declines while widowhood rises sharply across generations, from Baby Boomers to the Greatest Generation. However, older men are consistently more likely than older women to be married with a spouse present, while women have substantially higher rates of widowhood across all three generational cohorts. This reflects a common pattern in later life, as men are more likely to remarry after losing a spouse, while women are more likely to remain widowed.
 
@@ -161,7 +163,7 @@ Nearly all renters pay cash rent, and the share of renters rises steadily across
 **3. Living Arrangements (Household Support)**
 
 
-<img width="850" alt="e3_dashboard_livinarrangment" src="https://github.com/user-attachments/assets/140c4dab-6552-4cc5-9146-ebe6a5e22a13" />
+<img width="850" alt="e3_dashboard_livinarrangment" src="https://github.com/user-attachments/assets/3b85cc0e-9a1f-4cb1-a99f-4df00bbd431a" />
 
 
 Across the state, over a quarter of all older adults live alone (27.4%). Comparing cohorts, this share rises considerably from 23.6% among Baby Boomers to 46.3% among the Greatest Generation, meaning nearly half of the oldest cohort lives alone. When combining those living alone with those residing in institutional settings or group quarters, the proportion increases from 25.4% among Baby Boomers to 64.0% among the Greatest Generation.
@@ -177,7 +179,8 @@ This section explores *Personal Physical Capabilities* by examining four major a
 
  **1. Overall of Functional Limitations**
 
-<img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/61fa543a-945f-4354-8fe4-aadce61a315b" />
+<img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/647be536-9734-45f1-8592-ab8293a00eea" />
+
 
 Across all three generational cohorts, ADL limitations are the most prevalent functional challenge among older adults in Massachusetts. The share of older adults reporting ADL limitations differs substantially across cohorts, at 13.8% for Baby Boomers, 34.1% for the Silent Generation, and 69.3% for the Greatest Generation.
 
@@ -188,7 +191,9 @@ Notably, in the Greatest Generation, the shares of older adults with ADL (69.3%)
  **2. Average Number of Functional Limitations**
  
 
-<img width="850" alt="p3_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/e5d573a5-2b85-4364-b580-d474e22c3094" />
+<img width="850" alt="p3_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/fa0e92f9-bd65-4d4f-8962-76317bfdc389" />
+
+
 
 Since Baby Boomers make up the largest share of the state's older population and are still relatively young, over two-thirds of Massachusetts older adults (68.2%) report no functional limitations. Meanwhile, 14.6% report one limitation, while the remaining 17.2% experience multiple limitations (two or more).
 
@@ -198,7 +203,8 @@ Comparing the average number of functional limitations by sex, Baby Boomers show
  **3. ADL Limitations & Sex**
 
 
-<img width="850" alt="p2_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/ba3a3660-e5ee-4155-81af-fd0f67dff658" />
+<img width="850" alt="p2_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/5010b6e7-5249-45f5-a1c8-74a305c5d464" />
+
 
 Among Massachusetts older adults with ADL difficulties, women account for nearly two-thirds of the population (62.3% vs. 37.7% for men). This difference is already present among the relatively younger and healthier Baby Boomers (13.8 percentage points), and the gap widens substantially across older cohorts, reaching 32.0 percentage points among the Silent Generation and 47.4 percentage points among the Greatest Generation.
 
@@ -210,7 +216,9 @@ This section explores how the fit between *Personal Functional Capacity (P)* and
 
 **1. ADL Limitations * Housing Teunre**
 
-<img width="850" alt="pe1_tenure" src="https://github.com/user-attachments/assets/7cb8bbde-1755-48b0-9022-7cd5a227a2c7" />
+
+<img width="850" alt="pe1_tenure" src="https://github.com/user-attachments/assets/6d88e510-6e2f-4052-afaf-d7738fd59aec" />
+
 
 
 Excluding institutional settings and group quarters, renters consistently report higher rates of ADL limitations and a higher average number of limitations than homeowners across all cohorts.
@@ -222,7 +230,10 @@ Among Baby Boomers, over a quarter of cash renters (27.1%) report ADL limitation
 **2. ADL Limitations * Living Arrangements**
 
 
-<img width="850" alt="pe2_arrangement" src="https://github.com/user-attachments/assets/d5d077a3-1b2c-43a5-9888-4c9361e0defe" />
+
+<img width="850" alt="pe2_arrangement" src="https://github.com/user-attachments/assets/95f1e5d5-9edf-453c-baf3-4ad362916108" />
+
+
 
 Excluding institutional settings and group quarters, older adults living with an adult child or other relatives consistently show the highest rates of ADL limitations and the highest average number of functional limitations among Baby Boomers and the Silent Generation. In the Silent Generation, 46.7% of those living with an adult child and 49.6% of those living with other relatives report ADL limitations, compared with less than 35% among older adults in other community living arrangements. These are also the only two community-dwelling groups in this cohort to average more than one functional limitation (1.48 and 1.37).
 
@@ -237,7 +248,8 @@ This section provides an additional analysis of *Personal Financial Security (F)
 **1. Public Benefit Coverage & Enrollment**
 
 
-<img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/ea8360e0-f64a-4e20-a102-24a2e9be1952" />
+<img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/02851e0f-f062-4fa7-a822-1474adb7a4d6" />
+
 
 Across the state, the vast majority of older adults in all three cohorts rely on Medicare alone (66%–71%), while only a small minority receive no public assistance at all.
 
@@ -247,7 +259,7 @@ In terms of broader public coverage, dual eligibility for Medicare and Medicaid 
 **2. Low-Income & Family Support**
 
 
-<img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/66dc61bb-a4ca-44b3-bb21-7a5a364000c0" />
+<img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/6cb409e3-02db-468f-8a38-0121a1323f1c" />
 
 
 While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the federal poverty line (FPL), this share is higher in the Silent Generation (28.2%) and reaches nearly one in three (32.8%) in the Greatest Generation.
@@ -275,8 +287,7 @@ The pattern shifts in the Greatest Generation. The share reporting ADL limitatio
 **4. Personal Functional Capacity (P) * Environmental Factors (E) * Personal Financial Security (F)**
 
 
-<img width="850" alt="f4_f*p*e" src="https://github.com/user-attachments/assets/8c876bb5-cc9f-4c1b-ac96-76aa44885a93" />
-
+<img width="850" alt="f4_f*p*e" src="https://github.com/user-attachments/assets/46e3e7fc-f74d-412e-a657-081f50c15d8a" />
 
 
 Among community-dwelling older adults living in households below 200% FPL, relying heavily on public support income (more than 70% of personal income), and reporting ADL limitations, renters and those living alone make up the largest shares across all three cohorts. However, the patterns differ between housing tenure and living arrangements.
