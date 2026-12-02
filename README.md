@@ -316,7 +316,9 @@ The second map compares the spatial distribution of older adults living alone by
 
 ### Map #3
 
-<img width="850" alt="argis_map_3" src="https://github.com/user-attachments/assets/d226b371-4ccb-41e8-a72b-416926118bd4" />
+
+<img width="850" alt="argis_map_3" alt="argis_map_3_updated" src="https://github.com/user-attachments/assets/f7c787b2-e690-460d-93da-399897892fda" />
+
 
 The third map also compares the spatial distribution of older adults living alone by housing tenure, but focuses specifically on those reporting ADL limitations. Interestingly, the spatial pattern shifts toward renters. Although most older adults in Massachusetts are homeowners, renters aged 65 and older living alone with ADL limitations are the predominant group across many areas of the state, with particularly strong predominance in parts of Hampden, Essex, and Suffolk Counties. Even in areas with lighter yellow shades, renters remain the predominant group, although the strength of their predominance varies geographically. In contrast, areas where homeowners are the predominant group show less widespread and generally weaker predominance than in the previous map. These areas are mainly found in parts of Essex County and the coastal areas of Barnstable, Dukes, and Nantucket Counties. This spatial pattern is consistent with the P × E × F analysis, which found that renters make up the largest share of community-dwelling older adults living in households below 200% FPL, relying heavily on public support income, and reporting ADL limitations across all three generational cohorts.
 
@@ -340,13 +342,10 @@ As illustrated in map, the different pattern of supply distributes throughout th
 
 
 
-
 ### Map #5
 
 
-<img width="850" alt="argis_map_5_updated" src="https://github.com/user-attachments/assets/8aabdc27-7936-46fb-bad3-0c096cd93f8b" />
-
-
+<img width="850" alt="argis_map_5_updated2" src="https://github.com/user-attachments/assets/7456628b-1dc1-4980-ade0-ada11052240e" />
 
 
 
