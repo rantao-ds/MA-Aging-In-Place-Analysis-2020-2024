@@ -74,15 +74,15 @@ As the analysis centers on E (environmental factors) and P (personal physical ca
 
 * **P (Personal Physical Capabilities)**
 
-  - **`has_adl`**: combining two variables, `DIFFCARE` and `DIFFPHYS`, indicating limitations in self-care and basic physical mobility.
+  - **`has_adl`**: A combined measure using variables `DIFFCARE` and `DIFFPHYS` to assess **Activities of Daily Living (ADL) limitations**, specifically difficulties with self-care and basic physical mobility. This serves as the primary measure of functional limitations in this aging-in-place analysis.
 
-  - **`has_iadl`**: representing the variable `DIFFMOB`, indicating limitations in performing basic activities outside the home independently. 
+  - **`has_iadl`**: Based on the `DIFFMOB` variable, measuring **Instrumental Activities of Daily Living (IADL) limitations**, specifically difficulties with activities outside the home that require independent functioning.
 
-  - **`has_cognitive`**: representing the variable `DIFFREM`, indicating difficulties with memory and cognitive functioning.
+  - **`has_cognitive`**: Based on the `DIFFREM` variable, measuring **Cognitive limitations**, including difficulties with memory and cognitive functioning.
 
-  - **`has_sensory`**: combining two variables, `DIFFEYE` and `DIFFHEAR`, indicating limitations in vision and hearing.
+  - **`has_sensory`**: A combined measure using variables `DIFFEYE` and `DIFFHEAR` to assess **Sensory limitations** related to vision and hearing.
 
-  - **`n_physical_limitations`**: counting the number of limitation categories above (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
+  - **`n_physical_limitations`**: Counts the number of limitation categories listed above  (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
 
 
 In addition to P and E, I also included F (Personal Financial Security) to identify older adults with low incomes and examine their reliance on public assistance programs and services. 
@@ -331,15 +331,11 @@ The third map also compares the spatial distribution of older adults living alon
 
 The fourth map presents the spatial distribution of HUD Section 202 Supportive Housing properties, focusing on the relationship between the supply of total units and total assisted units. This analysis builds on the previous map's finding that renters are the predominant group among older adults living alone with ADL limitations. HUD Section 202 is the only federal housing program exclusively designed to provide affordable supportive housing for older adults.
 
-In the map, dark brown represents areas where Section 202 properties have a high supply of both total units and assisted units. Blue represents areas with a high supply of total units but a low supply of assisted units. Orange represents areas with a low supply of total units but a high proportion of assisted units relative to total units. Finally, cream represents areas with a low supply of both total units and assisted units.
+The bivariate color scheme illustrates the relationship between total Section 202 units and total assisted units through nine shades, representing different combinations of supply levels. Dark brown indicates areas with a high supply of both total units and assisted units, while cream represents areas with a low supply of both. Blue shades indicate areas with relatively high total-unit supply but lower assisted-unit supply. In contrast, orange shades represent areas with relatively low total-unit supply but higher assisted-unit supply. The intermediate shades reflect varying combinations of these two dimensions.
 
-As illustrated in the map, different patterns of Section 202 housing supply are distributed throughout the state. However, areas with high supplies of both total units and assisted units are found only in parts of Berkshire, Hampden, Suffolk, and Bristol Counties. In contrast, large areas of the map are shaded cream, indicating relatively low supplies of both total units and assisted units.
+The map shows that areas with a high supply of both total units and assisted units (dark brown) are limited to parts of Berkshire, Hampden, Suffolk, and Bristol Counties. In contrast, cream-shaded areas, representing a low supply of both types of units, cover large portions of the state.
 
-
-As illustrated in map, the different pattern of supply distributes throughout the state but the high supply on both high on total units and total assisted units only found in areas in Berkshire, Hampden, Suffolk, and Bistol county, while large areas on the map presents with cream shade, low supply both on total units and total assisted living. Another intersting spaitally finding is that the areas with orange shade on the maps show lighter shades of orange, indicating comparing lower supply in the total units offer but compare high number of asssited unite offering in the property. In constrast, the blues shade on the map show two patterns. The daker shape on the southern part of Worcester county and Barnstable, Dukes, and Nantucket county in costal areas indicatding a high supply on total units with a comparable higher assisted units in those property. For Lighter blue shades in the areas of Middlesex and Suffolk county are expected have high supply on total unites but comparable lower supply of assisted unit in the house. 
-
-
-
+The map also reveals contrasting patterns across the state. Orange-shaded areas, found in parts of Middlesex, Essex, and Norfolk Counties, have relatively low total-unit supply but comparatively high assisted-unit supply. In contrast, blue-shaded areas, appearing in parts of Worcester, Middlesex, and Suffolk Counties, as well as the coastal areas of Barnstable, Dukes, and Nantucket Counties, have relatively high total-unit supply but lower assisted-unit supply. These patterns highlight that a larger supply of Section 202 housing does not necessarily correspond to a larger supply of assisted units.
 
 
 ### Map #5
@@ -347,9 +343,15 @@ As illustrated in map, the different pattern of supply distributes throughout th
 
 <img width="850" alt="argis_map_5_updated2" src="https://github.com/user-attachments/assets/7456628b-1dc1-4980-ade0-ada11052240e" />
 
+The last map illustrates the geographic distribution of older renters living alone with ADL limitations across Massachusetts. The shaded areas show their share of the older adult population in each area, while the colored dots represent individual HUD Section 202 properties and indicate each property's occupancy rate. Cream-colored dots represent properties with occupancy rates around the statewide average of 85%. Red shades indicate rates above the statewide average, with the darkest red representing approximately 99%, suggesting that these properties are nearly fully occupied. In contrast, green shades indicate rates below the statewide average, with the darkest green representing properties with occupancy rates below 53%.
 
+As shown in the map, this group accounts for less than 2.5% to 5% of the older adult population across most areas in Massachusetts. In parts of Hampden, Worcester, Middlesex, Essex, and Suffolk Counties, the share ranges from over 5% to over 7.5%.
 
+Meanwhile, most Section 202 properties across the state are represented by red-shaded dots, with the majority appearing in the darkest red. This indicates that most properties have occupancy rates close to 99% and are nearly fully occupied. A few light-red and cream-colored dots are also scattered across the state, representing properties with occupancy rates slightly above or around the statewide average.
 
+The spatial pattern also shows that green-shaded dots, indicating below-average occupancy rates, are concentrated mainly in Middlesex and Suffolk Counties, within the Greater Boston metropolitan area. Relatively few green-shaded dots appear in areas with lower shares of older renters living alone with ADL limitations. In areas where this group represents a higher share of the older adult population, only one or two Section 202 properties have below-average occupancy rates.
+
+Overall, the map shows that most Section 202 properties across Massachusetts are nearly fully occupied, while properties with below-average occupancy rates are more concentrated in the Greater Boston metropolitan area.
 
 
 ## Conclusion
