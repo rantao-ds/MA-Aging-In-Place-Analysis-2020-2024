@@ -113,7 +113,6 @@ Interestingly, even though the oldest Baby Boomers turned 65 only about a decade
 <img width="1300" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/57df2812-a96f-46f1-935e-070cd8cce004" />
 
 
-
 Across both sexes, the proportion of married older adults steadily declines while widowhood rises sharply across generations, from Baby Boomers to the Greatest Generation. However, older men are consistently more likely than older women to be married with a spouse present, while women have substantially higher rates of widowhood across all three generational cohorts. This reflects a common pattern in later life, as men are more likely to remarry after losing a spouse, while women are more likely to remain widowed.
 
 Another interesting finding across all three cohorts is the share of divorced and never-married older adults. Women generally have slightly higher percentages of divorce and never-married status than men, although these differences are much smaller than the gaps seen in marriage and widowhood. Meanwhile, Baby Boomers have comparatively higher proportions of divorced and never-married individuals than older generations, reflecting changing attitudes toward marriage, divorce, and family structures.
@@ -222,9 +221,7 @@ Among Baby Boomers, over a quarter of cash renters (27.1%) report ADL limitation
 **2. ADL Limitations * Living Arrangements**
 
 
-
 <img width="850" alt="pe2_arrangement" src="https://github.com/user-attachments/assets/95f1e5d5-9edf-453c-baf3-4ad362916108" />
-
 
 
 Excluding institutional settings and group quarters, older adults living with an adult child or other relatives consistently show the highest rates of ADL limitations and the highest average number of functional limitations among Baby Boomers and the Silent Generation. In the Silent Generation, 46.7% of those living with an adult child and 49.6% of those living with other relatives report ADL limitations, compared with less than 35% among older adults in other community living arrangements. These are also the only two community-dwelling groups in this cohort to average more than one functional limitation (1.48 and 1.37).
@@ -347,6 +344,8 @@ Overall, the map shows that most Section 202 properties across Massachusetts are
 
 
 ## Summary 
+
+O
 
 
 
