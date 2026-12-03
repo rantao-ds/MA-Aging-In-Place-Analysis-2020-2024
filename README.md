@@ -205,7 +205,7 @@ Among Massachusetts older adults with ADL difficulties, women account for nearly
 This section explores how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* shapes older adults' ability to stay in their homes and live independently. Environmental press primarily centers on Housing Tenure (Residential Stability) and Living Arrangements (Household Support).
 
 
-**1. ADL Limitations * Housing Teunre**
+**1. Functional Limitations * Housing Teunre**
 
 
 <img width="850" alt="pe1_tenure" src="https://github.com/user-attachments/assets/6d88e510-6e2f-4052-afaf-d7738fd59aec" />
@@ -218,7 +218,7 @@ Among Baby Boomers, over a quarter of cash renters (27.1%) report ADL limitation
 
 
 
-**2. ADL Limitations * Living Arrangements**
+**2. Functional Limitations  * Living Arrangements**
 
 
 <img width="850" alt="pe2_arrangement" src="https://github.com/user-attachments/assets/95f1e5d5-9edf-453c-baf3-4ad362916108" />
@@ -345,14 +345,10 @@ Overall, the map shows that most Section 202 properties across Massachusetts are
 
 ## Summary 
 
-One of the key finding o
+Across the analysis of three generational cohorts of older adults in Massachusetts, one key finding is that renters tend to experience greater functional vulnerability, as shown in the previous P × E and P × E × F analyses. Comparisons across housing tenure also reveal substantial differences in the prevalence of ADL limitations and the average number of functional limitations between homeowners and renters. These differences are particularly pronounced among Baby Boomers and the Silent Generation, especially within the low-income group that relies heavily on public support income. Nevertheless, older adults experience age-related functional decline regardless of homeownership status, which can reduce their Personal Physical Capabilities (P). However, homeowners may have greater flexibility to modify their living environments (E) to accommodate these changes. By contrast, renters may have less control over their living environments and fewer opportunities to make modifications to meet their changing needs. As a result, they may remain in environments that do not adequately support their needs or eventually need to relocate to more suitable housing.
 
+Household support is another important environmental resource (E), as living with family members may provide assistance with daily activities for older adults experiencing declines in physical capabilities (P), potentially helping them remain in their communities and delay or reduce the need for institutionalization. However, the analysis does not show a substantial difference in ADL prevalence or the average number of functional limitations between older adults living alone and those living with family members among the Baby Boomer and Silent Generation cohorts. Yet, among low-income older adults with ADL limitations, living alone is the predominant arrangement across all three generations. This raises concerns about the potential loss of household support among the oldest old, as well as the challenges faced by older adults living alone with functional limitations in maintaining their independence and aging in place.
 
+From a financial perspective, homeowners may have more options when planning how and where to age in place. For example, a reverse mortgage may allow homeowners to access their home equity to generate additional cash flow, providing greater financial flexibility to support their aging-in-place needs. In contrast, low-income renters who rely heavily on public assistance may have much more limited housing options and depend largely on federally subsidized housing programs. As the analysis of HUD Section 202 properties in Massachusetts shows, most properties have occupancy rates above the statewide average and are nearly fully occupied. Additionally, the number of assisted units may be limited compared with the overall supply of units in Section 202 properties, potentially restricting housing options for low-income older adults with ADL limitations. Project-based Section 8 housing also provides subsidized rental options that can offer low-income older adults greater housing stability and an opportunity to remain in their communities. However, the availability of these housing options may become more limited as existing project-based Section 8 contracts reach expiration and are not renewed.
 
-
-
-
-
-
-
-
+As older adults experience declines in Personal Physical Capabilities (P), improving their living environments (E) becomes increasingly important to maintaining a good person–environment fit and supporting their ability to age in place. Meanwhile, as the large Baby Boomer generation continues to age, population aging is likely to become an increasingly significant issue not only in Massachusetts but across the nation. In Massachusetts, the majority of Baby Boomers are homeowners, regardless of mortgage status. Providing home modifications and incorporating universal design features will therefore be important to helping them remain safely and independently in their homes. Although only one in five Baby Boomers are renters, they may face additional challenges due to the high occupancy rates of existing subsidized housing properties, the limited availability of assisted units, and potential reductions in affordable housing options. These challenges are particularly important given the substantial size of this generation.
