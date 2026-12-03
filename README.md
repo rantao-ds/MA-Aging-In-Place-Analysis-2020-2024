@@ -236,7 +236,7 @@ This section provides an additional analysis of *Personal Financial Security (F)
 **1. Public Benefit Coverage & Enrollment**
 
 
-<img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/02851e0f-f062-4fa7-a822-1474adb7a4d6" />
+<img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/3479aa41-7f82-4a0c-ac0c-6692bd3f492c" />
 
 
 Across the state, the vast majority of older adults in all three cohorts rely on Medicare alone (66%–71%), while only a small minority receive no public assistance at all.
@@ -345,7 +345,7 @@ Overall, the map shows that most Section 202 properties across Massachusetts are
 
 ## Summary 
 
-O
+One of the key finding o
 
 
 
