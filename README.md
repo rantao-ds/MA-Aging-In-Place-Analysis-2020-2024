@@ -11,19 +11,6 @@ During my graduate studies at the University of Southern California, I had the o
 For this project, I apply this framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
 
 
-### Technical Highlights
-*
-*
-*
-
-### Key Findings
-* **1**
-* **2**
-* **3**
-
---- 
-
-
 ## Data
 
 The main data was retrieved from **IPUMS USA** using the 2020–2024 ACS 5-year sample, restricted to Massachusetts.
@@ -65,12 +52,11 @@ As the analysis centers on E (environmental factors) and P (personal physical ca
 
 * **E (Environmental Factors)**
 
-  - **`community_dwelling`**: combining `OWNERSHP` and `GQ` to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group                                    quarters.
+  - **`community_dwelling`**: Combines `OWNERSHP` and `GQ` variables to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group quarters.
     
-  - **`housing_tenure`**: representing `OWNERSHPD`, indicating homeownership and rental status among older adults living in community-based housing, including Owner (No Mortgage), Owner                             (With Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent).  Institution / Group Quarters observations are assigned NA.
+  - **`housing_tenure`**: Based on the `OWNERSHPD` variable, identifying homeownership and rental status among older adults living in community-based housing. Categories include Owner (No Mortgage), Owner (With Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent). Institutional and group quarters observations are assigned `NA`.
     
-  - **`living_arrangement`**: combining the derived household size variable (`n_hh`), relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older                                  adults' living arrangements, including Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling,                                    Lives with Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
-
+  - **`living_arrangement`**: Combines the household size variable I created (`n_hh`), the relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older adults' living arrangements. Categories include Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling, Lives with Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
 
 * **P (Personal Physical Capabilities)**
 
@@ -89,21 +75,21 @@ In addition to P and E, I also included F (Personal Financial Security) to ident
 
 * **F (Personal Financial Security)**
   
-  - **`under_200_fpl`**: representing the variable `POVERTY`, identifying older adults with family incomes below 200% of the federal poverty threshold.
+  - **`under_200_fpl`**: Based on the `POVERTY` variable, identifying older adults living in households with incomes below 200% of the federal poverty threshold.
  
-  - **`snap_recipient`**: representing the variable `FOODSTMP`, identifying older adults who receive SNAP (food stamp) benefits.
+  - **`snap_recipient`**: Based on the `FOODSTMP` variable, identifying older adults who receive Supplemental Nutrition Assistance Program (SNAP) benefits.
  
-  - **`has_medicare`**: representing the variable `HINSCARE`, identifying older adults covered by Medicare.
+  - **`has_medicare`**: Based on the `HINSCARE` variable, identifying older adults who have Medicare coverage.
  
-  - **`has_medicaid`**: representing the variable `HINSCAID`, identifying older adults covered by Medicaid (MassHealth).
+  - **`has_medicaid`**: Based on the `HINSCAID` variable, identifying older adults who have Medicaid (MassHealth) coverage.
   
-  - **`total_support_income`**: summing four variables, `INCSS`, `INCWELFR`, `INCRETIR`,`INCSUPP`, to calculate the total amount of income older adults receive from Social Security,                                       public assistance / welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
-    
-  - **`pct_support_income`**: representing the percentage of older adults’ total personal income (`INCTOT`) accounted for by `total_support_income`.
+  - **`total_support_income`**: Sums four variables (`INCSS`, `INCWELFR`, `INCRETIR`, and `INCSUPP`), to calculate the total income older adults receive from Social Security, public assistance and welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
+
+  - **`pct_support_income`**: Measures the percentage of older adults' total personal income (`INCTOT`) accounted for by `total_support_income`.
  
-  - **`support_level`**: categorizing `pct_support_income` into four groups based on percentage: "No Support (0%)", "Light Support (<30%)", "Moderate Support (30–70%)", and "High Support                           (>70%)".
+  - **`support_level`**: Categorizes `pct_support_income` into four groups based on the percentage of personal income from support sources: "No Support (0%)", "Light Support (<30%)", "Moderate Support (30–70%)", and "High Support (>70%)".
  
-  - **`family_income_support`**: representing whether older adults receive additional financial support from family members, based on whether family income (`FTOTINC`) exceeds their total                                  personal income (`INCTOT`). Institutional and group quarters observations are excluded and assigned `NA`.
+  - **`family_income_support`**: Identifies whether older adults receive additional financial support from family members by comparing family income (`FTOTINC`) with their total personal income (`INCTOT`). If family income exceeds personal income, the variable indicates additional family financial support. Institutional and group quarters observations are excluded and assigned `NA`.
 
 
 
@@ -178,12 +164,19 @@ This section explores *Personal Physical Capabilities* by examining four major a
 
  **1. Overall of Functional Limitations**
 
-<img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/647be536-9734-45f1-8592-ab8293a00eea" />
+
+<img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/fc67a51b-e3a4-4fad-adab-931cc1eebf82" />
+
 
 
 Across all three generational cohorts, ADL limitations are the most prevalent functional challenge among older adults in Massachusetts. The share of older adults reporting ADL limitations differs substantially across cohorts, at 13.8% for Baby Boomers, 34.1% for the Silent Generation, and 69.3% for the Greatest Generation.
 
 Notably, in the Greatest Generation, the shares of older adults with ADL (69.3%) and IADL limitations (62.6%) both exceed those without these difficulties. In contrast, the vast majority of Baby Boomers and Silent Generation older adults do not report these difficulties. Because aging in place depends heavily on the ability to maintain independence in self-care and mobility at home, the remainder of this analysis focuses primarily on ADL limitations and the total number of functional limitations.
+
+
+> **ADL (Activities of Daily Living)**: Basic self-care and physical mobility tasks essential for daily functioning (e.g., bathing, dressing, eating, and walking).
+
+> **IADL (Instrumental Activities of Daily Living)**: More complex tasks required to live independently in the community (e.g., managing medications, handling finances, preparing meals, and running errands).
 
 
 
@@ -241,8 +234,7 @@ A notable shift occurs in the Greatest Generation, where the highest rates of AD
 
 ### Personal Financial Security (F)
 
-This section provides an additional analysis of *Personal Financial Security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. It also examines how low-income status interacts with *Personal Physical Capabilities (P)* and *Environmental Factors (E)* to shape Aging in Place conditions.
-
+This section provides an additional analysis of *Personal Financial Security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. While the Federal Poverty Line (FPL) is set at 100%, this analysis uses **200% FPL** to capture a broader population of older adults who may face financial constraints, particularly given Massachusetts' relatively high cost of living. It also examines how low-income status interacts with *Personal Physical Capabilities (P)* and *Environmental Factors (E)* to shape aging-in-place conditions.
 
 **1. Public Benefit Coverage & Enrollment**
 
@@ -261,7 +253,7 @@ In terms of broader public coverage, dual eligibility for Medicare and Medicaid 
 <img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/6cb409e3-02db-468f-8a38-0121a1323f1c" />
 
 
-While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the federal poverty line (FPL), this share is higher in the Silent Generation (28.2%) and reaches nearly one in three (32.8%) in the Greatest Generation.
+While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the Federal Poverty Line (FPL), this share is higher in the Silent Generation (28.2%) and reaches nearly one in three (32.8%) in the Greatest Generation.
 
 Among older adults living in households below 200% FPL, those whose support income accounts for more than 70% of their personal income and who have no additional family financial support make up the largest group across all three cohorts. This group represents 48.5% of low-income Baby Boomers, 60.1% of the Silent Generation, and 70.7% of the Greatest Generation.
 
@@ -354,7 +346,7 @@ The spatial pattern also shows that green-shaded dots, indicating below-average 
 Overall, the map shows that most Section 202 properties across Massachusetts are nearly fully occupied, while properties with below-average occupancy rates are more concentrated in the Greater Boston metropolitan area.
 
 
-## Conclusion
+## Summary 
 
 
 
