@@ -1,5 +1,5 @@
 # Aging in Place: MA Older Adult Person-Environment Fit Analysis (2020-2024)
-An analysis of how environmental factors and physical capabilities interact to influence the potential for aging in place among older adults (65+) in Massachusetts, using 2020–2024 ACS 5-year estimates with R and ArcGIS.
+An analysis of how environmental factors and personal physical capabilities interact to influence the potential for aging in place among older adults (65+) in Massachusetts, using 2020–2024 ACS 5-year estimates with R and ArcGIS.
 
 
 
