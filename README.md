@@ -123,7 +123,7 @@ Overall, these patterns suggest that older women in Massachusetts may face great
 
 ### Environmental Factors (E)
 
-This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** compares community-based housing with institutional settings and group quarters. Second, **Housing Stability** considers whether older adults can afford to stay in their homes over time. Third, **Household Support** looks at whether older adults live alone or with family members who can provide daily assistance.
+This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** compares community-based housing with institutional settings and group quarters. Second, **Housing Stability** considers whether older adults can afford to stay in their homes over time. Third, **Household Support** looks at whether older adults live alone or with family members who can provide daily assistance. For a broader overview of the demographic and housing characteristics of each cohort, see [Table 1](https://github.com/rantao-ds/MA-Aging-In-Place-Analysis-2020-2024/blob/main/table-1-ma-older-adult-profile.pdf).
 
 
 **1. Primary Living Setting (Independency)**
