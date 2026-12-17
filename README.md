@@ -1,27 +1,26 @@
 # Aging in Place: MA Older Adult Person-Environment Fit Analysis (2020-2024)
-An analysis of how environmental factors and personal physical capabilities interact to influence the potential for aging in place among older adults (65+) in Massachusetts, using 2020–2024 ACS 5-year estimates with R and ArcGIS.
-
+An analysis of how environmental factors, personal functional capacity, and financial security interact to shape the potential for aging in place among older adults (65+) in Massachusetts, using 2020–2024 ACS 5-year estimates with R and ArcGIS.
 
 
 ### Why This Project
-*Aging in Place* has always been one of my favorite topics to explore. This is not just because of the growing pressure of an aging population, but because older adults face real challenges staying independent as physical limitations arise.
+*Aging in Place* has always been one of my favorite topics to explore. This is not only because of the growing challenges associated with an aging population, but also because older adults face real difficulties maintaining their independence as functional limitations emerge.
 
-During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's work on home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, from private residences to urban spaces, can better support older adults in maintaining their independence so they can stay in their homes and communities as long as possible.
+During my graduate studies at the University of Southern California, I had the opportunity to learn about Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) from Dr. Jon Pynoos. I was particularly interested in how environmental press (E) and personal competence (P) interact to shape older adults' everyday experiences. Dr. Pynoos's work on home modifications, universal design, and subsidized supportive housing inspired me to explore how the built environment, from private residences to urban spaces, can better support older adults in maintaining their independence and remaining in their homes and communities as long as possible.
 
-For this project, I apply this framework to explore how the relationship between older adults' physical capabilities and their living and social environments may influence their ability to age in place in Massachusetts.
+For this project, I apply Lawton's P–E Fit framework, incorporating Personal Financial Security (F) as an additional analytical dimension, to explore how Personal Functional Capacity (P), Environmental Factors (E), and Personal Financial Security (F) interact to shape the potential for aging in place.
 
 
 ## Data
 
-The main data was retrieved from **IPUMS USA** using the 2020–2024 ACS 5-year sample, restricted to Massachusetts.
+The primary dataset was retrieved from **IPUMS USA** using the 2020–2024 ACS 5-year sample, restricted to Massachusetts.
 
-GIS data:
+GIS Data:
 
-- PUMA Boundaries: Retrieved from **IPUMS NHGIS** for the 2020–2024 ACS 5-year period and joined with the main dataset for spatial analysis.
+- **PUMA Boundaries**: Retrieved from **IPUMS NHGIS** for the 2020–2024 ACS 5-year period and joined with the primary dataset for spatial analysis.
   
-- County Boundaries: Retrieved from the *USA Census Counties* layer in **Esri Living Atlas** to provide geographic reference and boundary labels for map visualizations.
+- **County Boundaries**: Retrieved from the *USA Census Counties* layer in **Esri Living Atlas** to provide geographic context and boundary labels for map visualizations.
 
-- HUD Section 202 Properties: Retrieved from **HUD Open Data** to map property locations and information.
+- **HUD Section 202 Properties**: Retrieved from **HUD Open Data** to map property locations and related information.
 
 
 **Data Source Citation:**
@@ -34,12 +33,12 @@ GIS data:
 
 > U.S. Department of Housing and Urban Development. HUD Section 202 Properties [web map]. HUD Open Data. Created December 20, 2019; updated October 26, 2026. https://hudgis-hud.opendata.arcgis.com/datasets/HUD::hud-section-202-properties/about
 
-Raw ACS/IPUMS data files are not included in this repository and can be obtained by registering through IPUMS USA/NHGIS and downloading the corresponding ACS 5-year samples. For detailed information on variable selection and definitions, please refer to [Code Book](https://github.com/user-attachments/files/35005924/code_14.pdf).
+The raw ACS/IPUMS microdata and NHGIS geographic files are not included in this repository and can be obtained by registering through IPUMS USA and NHGIS, respectively, and downloading the corresponding datasets. For detailed information on variable selection and definitions, please refer to the [CodeBook](https://github.com/user-attachments/files/35005924/code_14.pdf).
 
 
 ### Data Wrangling 
 
-After filtering the data to individuals aged 65 and older, the final sample includes **76,899 observations** for descriptive and spatial analysis. To explore generational differences within the P–E Fit framework, older adults were categorized into three cohorts based on birth year: 
+After filtering the data to individuals aged 65 and older, the final analytical sample includes **76,899 observations** for descriptive and spatial analyses. To examine generational differences within the P–E Fit framework, older adults were categorized into three generational cohorts based on birth year:
 
 * **Greatest Generation** (1900–1926)
 
@@ -48,17 +47,17 @@ After filtering the data to individuals aged 65 and older, the final sample incl
 * **Baby Boomers** (1946–1964)
 
 
-As the analysis centers on E (environmental factors) and P (personal physical capabilities), the following variables were categorized and engineered:
+Based on the P–E Fit framework, the following variables were created and categorized to examine Environmental Factors (E) and Personal Functional Capacity (P):
 
 * **E (Environmental Factors)**
 
   - **`community_dwelling`**: Combines `OWNERSHP` and `GQ` variables to distinguish older adults living in community-based housing from those living in institutional and noninstitutional group quarters.
     
-  - **`housing_tenure`**: Based on the `OWNERSHPD` variable, identifying homeownership and rental status among older adults living in community-based housing. Categories include Owner (No Mortgage), Owner (With Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent). Institutional and group quarters observations are assigned `NA`.
+  - **`housing_tenure`**: Based on the `OWNERSHPD` variable, identifying homeownership and rental status among older adults living in community-based housing. Categories include Owner (No Mortgage), Owner (With Mortgage), Renter (No Cash Rent), and Renter (With Cash Rent). Institutional and group-quarter observations are assigned `NA`.
     
   - **`living_arrangement`**: Combines the household size variable I created (`n_hh`), the relationship to the household head (`RELATE`), and group-quarter status (`GQ`) to categorize older adults' living arrangements. Categories include Living Alone, Senior is Head (Living with Others), Lives with Spouse, Lives with Adult Child, Lives with Sibling, Lives with Older Parent, Lives with Non-Relatives / Roommates, Lives with Other Relatives, and Institution / Group Quarters.
 
-* **P (Personal Physical Capabilities)**
+* **P (Personal Functional Capacity)**
 
   - **`has_adl`**: A combined measure using variables `DIFFCARE` and `DIFFPHYS` to assess **Activities of Daily Living (ADL) limitations**, specifically difficulties with self-care and basic physical mobility. This serves as the primary measure of functional limitations in this aging-in-place analysis.
 
@@ -68,10 +67,10 @@ As the analysis centers on E (environmental factors) and P (personal physical ca
 
   - **`has_sensory`**: A combined measure using variables `DIFFEYE` and `DIFFHEAR` to assess **Sensory limitations** related to vision and hearing.
 
-  - **`n_physical_limitations`**: Counts the number of limitation categories listed above  (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
+  - **`n_limitations`**: Counts the number of limitation categories across the four measures (`has_adl`, `has_iadl`, `has_cognitive`, and `has_sensory`) for each observation.
 
 
-In addition to P and E, I also included F (Personal Financial Security) to identify older adults with low incomes and examine their reliance on public assistance programs and services. 
+In addition to P and E, I also incorporated F (Personal Financial Security) as an additional analytical dimension to identify older adults with limited financial resources and examine their reliance on public assistance programs and family income support.
 
 * **F (Personal Financial Security)**
   
@@ -79,23 +78,23 @@ In addition to P and E, I also included F (Personal Financial Security) to ident
  
   - **`snap_recipient`**: Based on the `FOODSTMP` variable, identifying older adults who receive Supplemental Nutrition Assistance Program (SNAP) benefits.
  
-  - **`has_medicare`**: Based on the `HINSCARE` variable, identifying older adults who have Medicare coverage.
+  - **`has_medicare`**: Based on the `HINSCARE` variable, identifying older adults with Medicare coverage.
  
-  - **`has_medicaid`**: Based on the `HINSCAID` variable, identifying older adults who have Medicaid (MassHealth) coverage.
+  - **`has_medicaid`**: Based on the `HINSCAID` variable, identifying older adults with Medicaid (MassHealth) coverage.
   
-  - **`total_support_income`**: Sums four variables (`INCSS`, `INCWELFR`, `INCRETIR`, and `INCSUPP`), to calculate the total income older adults receive from Social Security, public assistance and welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
+  - **`total_support_income`**: Sums four variables (`INCSS`, `INCWELFR`, `INCRETIR`, and `INCSUPP`) to calculate total income received from Social Security, public assistance and welfare cash, retirement and pension income, and Supplemental Security Income (SSI).
 
   - **`pct_support_income`**: Measures the percentage of older adults' total personal income (`INCTOT`) accounted for by `total_support_income`.
  
   - **`support_level`**: Categorizes `pct_support_income` into four groups based on the percentage of personal income from support sources: "No Support (0%)", "Light Support (<30%)", "Moderate Support (30–70%)", and "High Support (>70%)".
  
-  - **`family_income_support`**: Identifies whether older adults receive additional financial support from family members by comparing family income (`FTOTINC`) with their total personal income (`INCTOT`). If family income exceeds personal income, the variable indicates additional family financial support. Institutional and group quarters observations are excluded and assigned `NA`.
+  - **`family_income_support`**: Identifies potential additional family financial support by comparing family income (`FTOTINC`) with total personal income (`INCTOT`). When family income exceeds personal income, the variable indicates that additional family income is available within the household. Institutional and group quarters observations are excluded and assigned `NA`.
 
 
 
 ## Exploratory Data Analysis (EDA)
 
-The goal of this exploratory analysis is to examine generational differences across **Environmental Factors (E)**, **Personal Functional Capacity (P)**, and **Personal Financial Security (F)**, as well as how these dimensions intersect to shape older adults' ability to age in place.
+The goal of this exploratory analysis is to examine generational differences across **Environmental Factors (E)**, **Personal Functional Capacity (P)**, and **Personal Financial Security (F)**, as well as how these dimensions intersect to shape older adults' potential to age in place.
 
 ### Demographic Overview
 
@@ -104,34 +103,32 @@ The goal of this exploratory analysis is to examine generational differences acr
 
 Based on the 2020–2024 ACS 5-year estimates, the total weighted population of Massachusetts was 7,044,056, of which 1,257,175 were adults aged 65 and older. Older adults accounted for approximately 17.85% of the state's total population.
 
-Overall, the sex difference among the state's older population is relatively modest (55.6% female vs. 44.4% male). This is largely because the population is dominated by Baby Boomers (53.4% female vs. 46.6% male) and the Silent Generation (59.7% female vs. 40.3% male), where proportions stay fairly close. With longer life expectancy, the sex distribution will likely remain stable and balanced.
+Overall, the sex distribution among older adults shows a modest female majority (55.6% female vs. 44.4% male). This pattern is largely reflected in the two largest generational cohorts: Baby Boomers (53.4% female vs. 46.6% male) and the Silent Generation (59.7% female vs. 40.3% male). 
 
-Interestingly, even though the oldest Baby Boomers turned 65 only about a decade ago, they already make up the majority of the state's older population. As more Boomers reach age 65 in the coming years, their share of the older adult population is expected to grow rapidly.
-
+Interestingly, although the oldest Baby Boomers reached age 65 in 2011, they already account for the majority of Massachusetts' older adult population. As more Baby Boomers reach age 65 over the coming years, their share of the older adult population is expected to continue growing.
 
 
 <img width="1300" alt="overview2_marst_by_gen_and_sex" src="https://github.com/user-attachments/assets/57df2812-a96f-46f1-935e-070cd8cce004" />
 
 
-Across both sexes, the proportion of married older adults steadily declines while widowhood rises sharply across generations, from Baby Boomers to the Greatest Generation. However, older men are consistently more likely than older women to be married with a spouse present, while women have substantially higher rates of widowhood across all three generational cohorts. This reflects a common pattern in later life, as men are more likely to remarry after losing a spouse, while women are more likely to remain widowed.
+Across both sexes, the proportion of married older adults steadily declines while widowhood rises sharply across generations, from Baby Boomers to the Greatest Generation. However, older men are consistently more likely than older women to be married with a spouse present, while women have substantially higher rates of widowhood across all three generational cohorts. These differences are consistent with broader patterns of gender differences in life expectancy and later-life marital status.
 
-Another interesting finding across all three cohorts is the share of divorced and never-married older adults. Women generally have slightly higher percentages of divorce and never-married status than men, although these differences are much smaller than the gaps seen in marriage and widowhood. Meanwhile, Baby Boomers have comparatively higher proportions of divorced and never-married individuals than older generations, reflecting changing attitudes toward marriage, divorce, and family structures.
+Another interesting finding across all three cohorts is the share of divorced and never-married older adults. Women generally have slightly higher percentages of divorced and never-married status than men, although these differences are much smaller than the gaps observed in marriage and widowhood. Meanwhile, Baby Boomers have comparatively higher proportions of divorced and never-married individuals than older generations, reflecting generational differences in marital and family patterns.
 
-Overall, these patterns suggest that older women in Massachusetts may face greater challenges when aging in place, as higher rates of widowhood and divorce may increase their need for additional support in later life. Meanwhile, Baby Boomers' changing relationship patterns may also affect their ability to live independently as they age.
+Overall, these patterns highlight substantial gender differences in marital status across generations, particularly the higher prevalence of widowhood among older women. These differences provide important demographic context for understanding the changing characteristics of Massachusetts' older adult population.
 
 
 
 ### Environmental Factors (E)
 
-This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** compares community-based housing with institutional settings and group quarters. Second, **Housing Stability** considers whether older adults can afford to stay in their homes over time. Third, **Household Support** looks at whether older adults live alone or with family members who can provide daily assistance. For a broader overview of the demographic and housing characteristics of each cohort, see [Table 1](https://github.com/rantao-ds/MA-Aging-In-Place-Analysis-2020-2024/blob/main/table-1-ma-older-adult-profile.pdf).
+This section explores *Environmental Factors* across three dimensions and compares their characteristics among three generational cohorts. First, **Living Independence** examines community-based housing versus institutional settings and group quarters. Second, **Housing Stability** examines homeownership and rental status as indicators of residential stability. Third, **Household Support** looks at whether older adults live alone or with family members who can provide daily assistance. For a broader overview of the demographic and housing characteristics of each cohort, see [Table 1](https://github.com/rantao-ds/MA-Aging-In-Place-Analysis-2020-2024/blob/main/table-1-ma-older-adult-profile.pdf).
 
 
 **1. Primary Living Setting (Independency)**
 
 <img width="850" alt="e1_dashboard_living_seting" src="https://github.com/user-attachments/assets/b2cbd5a0-3405-4896-94f9-ba89a28dcdca" />
 
-Across the state, the vast majority of older adults live in community settings, while only a small fraction reside in institutional settings or group quarters. Comparing cohorts, the proportion of seniors living in institutional settings or group quarters increases across generations, from Baby Boomers to the Greatest Generation, although community living remains the dominant arrangement for all three groups.
-
+Across Massachusetts, the vast majority of older adults live in community-based settings, while only a small fraction reside in institutional settings or group quarters. Comparing generational cohorts, the proportion living in institutional settings or group quarters increases from Baby Boomers to the Greatest Generation, although community-based living remains the dominant arrangement across all three cohorts.
 
 **2. Housing Tenure (Stability)**
 
@@ -139,9 +136,9 @@ Across the state, the vast majority of older adults live in community settings, 
 
 Excluding institutional settings and group quarters, the vast majority of Massachusetts older adults are homeowners, while renters make up only about 21.5% of the population. However, homeownership does not always mean living debt-free. A substantial share of older adults still carry a mortgage (32.7%), leaving a relatively narrow gap with those who own their homes free and clear (42.4%).
 
-For Baby Boomers, the gap is much narrower, with nearly as many still paying a mortgage (37.7%) as those who own their homes free and clear (40.3%). In contrast, holding a mortgage drops sharply in older cohorts, falling to 22.9% for the Silent Generation and just 12.3% for the Greatest Generation, as more homeowners have paid off their loans.
+For Baby Boomers, the gap is even narrower, with nearly as many still paying a mortgage (37.7%) as those who own their homes free and clear (40.3%). In contrast, the share of homeowners carrying a mortgage is lower among older cohorts, at 22.9% for the Silent Generation and 12.3% for the Greatest Generation.
 
-Nearly all renters pay cash rent, and the share of renters rises steadily across older cohorts, reaching about 30% among the Greatest Generation. At the same time, the share living in institutional settings or group quarters jumps dramatically, rising from 1.8% among Baby Boomers to 17.7% in the Greatest Generation, largely driven by age-related health conditions and physical limitations.
+Nearly all renters pay cash rent, and the renter share is highest among the Greatest Generation, at approximately 30%. Comparing the youngest and oldest cohorts, institutional and group-quarter residence accounts for 1.8% of Baby Boomers, compared with 17.7% of the Greatest Generation.
 
 
 **3. Living Arrangements (Household Support)**
@@ -150,15 +147,14 @@ Nearly all renters pay cash rent, and the share of renters rises steadily across
 <img width="850" alt="e3_dashboard_livinarrangment" src="https://github.com/user-attachments/assets/3b85cc0e-9a1f-4cb1-a99f-4df00bbd431a" />
 
 
-Across the state, over a quarter of all older adults live alone (27.4%). Comparing cohorts, this share rises considerably from 23.6% among Baby Boomers to 46.3% among the Greatest Generation, meaning nearly half of the oldest cohort lives alone. When combining those living alone with those residing in institutional settings or group quarters, the proportion increases from 25.4% among Baby Boomers to 64.0% among the Greatest Generation.
+Across the state, over a quarter of all older adults live alone (27.4%). Comparing cohorts, this share is substantially higher among the Greatest Generation (46.3%) than among Baby Boomers (23.6%), meaning nearly half of the oldest cohort lives alone. When combining those living alone with those residing in institutional settings or group quarters, the proportion reaches 64.0% among the Greatest Generation, compared with 25.4% among Baby Boomers.
 
-Another interesting finding is that the proportion of older adults living with their adult children increases across generations, rising from 4.4% among Baby Boomers to 13.3% among the Greatest Generation, while most other living arrangements become less common. This pattern suggests that adult children may play an increasingly important role in providing support and caregiving as older adults age.
-
+Another interesting finding is that living with adult children is more common among the Greatest Generation (13.3%) than among Baby Boomers (4.4%), while most other living arrangements account for smaller shares among the oldest cohort. This highlights the different household arrangements across generations and the potential role of adult children in providing household support.
 
 
 ### Personal Functional Capacity (P)
 
-This section explores *Personal Physical Capabilities* by examining four major age-related functional limitations: **ADL Limitations (Self-Care / Walking)**, **IADL Limitations (Independent Living)**, **Sensory Limitations (Vision / Hearing)**, and **Cognitive Limitations (Memory / Concentration)**. 
+This section examines four major types of functional limitations among older adults: **ADL Limitations (Self-Care / Walking)**, **IADL Limitations (Independent Living)**, **Sensory Limitations (Vision / Hearing)**, and **Cognitive Limitations (Memory / Concentration)**. 
 
 
  **1. Overall of Functional Limitations**
@@ -167,15 +163,14 @@ This section explores *Personal Physical Capabilities* by examining four major a
 <img width="850" alt="p1_functional_domains_by_generation" src="https://github.com/user-attachments/assets/fc67a51b-e3a4-4fad-adab-931cc1eebf82" />
 
 
+Across all three generational cohorts, ADL limitations are the most prevalent functional challenge among older adults in Massachusetts. The share of older adults reporting ADL limitations differs substantially across cohorts: 13.8% among Baby Boomers, 34.1% among the Silent Generation, and 69.3% among the Greatest Generation.
 
-Across all three generational cohorts, ADL limitations are the most prevalent functional challenge among older adults in Massachusetts. The share of older adults reporting ADL limitations differs substantially across cohorts, at 13.8% for Baby Boomers, 34.1% for the Silent Generation, and 69.3% for the Greatest Generation.
-
-Notably, in the Greatest Generation, the shares of older adults with ADL (69.3%) and IADL limitations (62.6%) both exceed those without these difficulties. In contrast, the vast majority of Baby Boomers and Silent Generation older adults do not report these difficulties. Because aging in place depends heavily on the ability to maintain independence in self-care and mobility at home, the remainder of this analysis focuses primarily on ADL limitations and the total number of functional limitations.
+Among the Greatest Generation, the proportions of older adults reporting ADL (69.3%) and IADL limitations (62.6%) both exceed those reporting no difficulties in these areas. In contrast, the vast majority of Baby Boomers and Silent Generation older adults do not report ADL or IADL limitations. Because aging in place depends heavily on maintaining independence in daily self-care and mobility, the remainder of this analysis focuses primarily on ADL limitations and the total number of functional limitations.
 
 
-> **ADL (Activities of Daily Living)**: Basic self-care and physical mobility tasks essential for daily functioning (e.g., bathing, dressing, eating, and walking).
+> **ADL (Activities of Daily Living)**: Basic self-care tasks essential for daily functioning (e.g., bathing, dressing, and eating).
 
-> **IADL (Instrumental Activities of Daily Living)**: More complex tasks required to live independently in the community (e.g., managing medications, handling finances, preparing meals, and running errands).
+> **IADL (Instrumental Activities of Daily Living)**: More complex activities associated with independent living (e.g., managing medications, handling finances, preparing meals, and running errands).
 
 
 
@@ -184,11 +179,9 @@ Notably, in the Greatest Generation, the shares of older adults with ADL (69.3%)
 
 <img width="850" alt="p3_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/fa0e92f9-bd65-4d4f-8962-76317bfdc389" />
 
+Across Massachusetts, 68.2% of older adults report no functional limitations. Meanwhile, 14.6% report one limitation, and a slightly larger share (17.2%) report two or more limitations.
 
-
-Since Baby Boomers make up the largest share of the state's older population and are still relatively young, over two-thirds of Massachusetts older adults (68.2%) report no functional limitations. Meanwhile, 14.6% report one limitation, while the remaining 17.2% experience multiple limitations (two or more).
-
-Comparing the average number of functional limitations by sex, Baby Boomers show little difference between females and males (0.37 vs. 0.39, respectively). However, a noticeable sex gap emerges among the older cohorts. Females report a higher average number of limitations than males in both the Silent Generation (1.09 vs. 0.91) and the Greatest Generation (2.24 vs. 1.88), with women in the oldest cohort averaging more than two functional limitations.
+Comparing the average number of functional limitations by sex, **Baby Boomers** show little difference between women and men (0.37 vs. 0.39, respectively). However, a more noticeable sex gap emerges among the older cohorts. Women report a higher average number of limitations than men in both the **Silent Generation** (1.09 vs. 0.91) and the **Greatest Generation** (2.24 vs. 1.88), with women in the oldest cohort averaging more than two functional limitations.
 
 
  **3. ADL Limitations & Sex**
@@ -196,13 +189,12 @@ Comparing the average number of functional limitations by sex, Baby Boomers show
 
 <img width="850" alt="p2_adl_by_sexngeneration" src="https://github.com/user-attachments/assets/5010b6e7-5249-45f5-a1c8-74a305c5d464" />
 
-
-Among Massachusetts older adults with ADL difficulties, women account for nearly two-thirds of the population (62.3% vs. 37.7% for men). This difference is already present among the relatively younger and healthier Baby Boomers (13.8 percentage points), and the gap widens substantially across older cohorts, reaching 32.0 percentage points among the Silent Generation and 47.4 percentage points among the Greatest Generation.
+Among Massachusetts older adults reporting ADL difficulties, women account for nearly two-thirds of the population (62.3%, compared with 37.7% for men). The difference in ADL prevalence between women and men is 13.8 percentage points among Baby Boomers, 32.0 percentage points among the Silent Generation, and 47.4 percentage points among the Greatest Generation.
 
 
 ### Personal Functional Capacity (P) * Environmental Factors (E)
 
-This section explores how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* shapes older adults' ability to stay in their homes and live independently. Environmental press primarily centers on Housing Tenure (Residential Stability) and Living Arrangements (Household Support).
+This section examines how the fit between *Personal Functional Capacity (P)* and *Environmental Factors (E)* relates to older adults' ability to remain in their homes and live independently. The analysis focuses on two aspects of environmental press: **Housing Tenure (Residential Stability)** and **Living Arrangements (Household Support)**.
 
 
 **1. Functional Limitations * Housing Teunre**
@@ -211,11 +203,9 @@ This section explores how the fit between *Personal Functional Capacity (P)* and
 <img width="850" alt="pe1_tenure" src="https://github.com/user-attachments/assets/6d88e510-6e2f-4052-afaf-d7738fd59aec" />
 
 
+Excluding institutional settings and group quarters, renters consistently report higher rates of ADL limitations and a higher average number of functional limitations than homeowners across all three cohorts.
 
-Excluding institutional settings and group quarters, renters consistently report higher rates of ADL limitations and a higher average number of limitations than homeowners across all cohorts.
-
-Among Baby Boomers, over a quarter of cash renters (27.1%) report ADL limitations, compared with 10% or less among homeowners, regardless of mortgage status. The disparity becomes more pronounced in the Silent Generation, where nearly half of cash renters (44.4%) report ADL limitations. They are also the only community-dwelling housing group in this cohort to average more than one functional limitation (1.26). The same pattern persists in the Greatest Generation, where renters continue to have the highest prevalence of ADL limitations (70.2%) and the highest average number of limitations (2.21), although the gap between renters and homeowners narrows as functional limitations become more common in the oldest cohort.
-
+Among **Baby Boomers**, over a quarter of cash renters (27.1%) report ADL limitations, compared with 8.3% of homeowners without a mortgage and 10.0% of those with a mortgage. The difference is more pronounced among the **Silent Generation**, where nearly half of cash renters (44.4%) report ADL limitations. Cash renters are also the only community-dwelling housing group in this cohort to average more than one functional limitation (1.26). A similar pattern is observed among the **Greatest Generation**, where cash renters have the highest ADL prevalence (70.2%) and average number of functional limitations (2.21).
 
 
 **2. Functional Limitations  * Living Arrangements**
@@ -224,24 +214,24 @@ Among Baby Boomers, over a quarter of cash renters (27.1%) report ADL limitation
 <img width="850" alt="pe2_arrangement" src="https://github.com/user-attachments/assets/95f1e5d5-9edf-453c-baf3-4ad362916108" />
 
 
-Excluding institutional settings and group quarters, older adults living with an adult child or other relatives consistently show the highest rates of ADL limitations and the highest average number of functional limitations among Baby Boomers and the Silent Generation. In the Silent Generation, 46.7% of those living with an adult child and 49.6% of those living with other relatives report ADL limitations, compared with less than 35% among older adults in other community living arrangements. These are also the only two community-dwelling groups in this cohort to average more than one functional limitation (1.48 and 1.37).
+Excluding institutional settings and group quarters, older adults living with an adult child or other relatives consistently show the highest rates of ADL limitations and the highest average number of functional limitations among Baby Boomers and the Silent Generation. This pattern is particularly pronounced among the **Silent Generation**, where 46.7% of those living with an adult child and 49.6% of those living with other relatives report ADL limitations, compared with less than 35% among older adults in other community living arrangements. These are also the only two community-dwelling groups in this cohort to average more than one functional limitation (1.48 and 1.37).
 
-A notable shift occurs in the Greatest Generation, where the highest rates of ADL limitations are found among those living with other relatives (81.4%) and siblings (80.7%). Notably, older adults living with siblings average 2.91 functional limitations, nearly matching the average among those in institutional settings and group quarters (2.99).
+Among the **Greatest Generation**, older adults living with other relatives (81.4%) and siblings (80.7%) have the highest rates of ADL limitations among community-dwelling groups. Those living with siblings also average 2.91 functional limitations, nearly matching the average among institutional and group-quarter residents (2.99).
 
 
 ### Personal Financial Security (F)
 
-This section provides an additional analysis of *Personal Financial Security (F)*, focusing on **low-income** older adults and the support they receive from public programs and family members. While the Federal Poverty Line (FPL) is set at 100%, this analysis uses **200% FPL** to capture a broader population of older adults who may face financial constraints, particularly given Massachusetts' relatively high cost of living. It also examines how low-income status interacts with *Personal Physical Capabilities (P)* and *Environmental Factors (E)* to shape aging-in-place conditions.
+This section provides an additional analysis of Personal Financial Security (F), focusing on **low-income** older adults and the support they receive from public programs and family members. While the Federal Poverty Level (FPL) represents the 100% poverty threshold, this analysis uses **200% FPL** to capture a broader population of older adults who may face financial constraints, particularly given Massachusetts' relatively high cost of living. It also examines how low-income status intersects with *Personal Functional Capacity (P)* and *Environmental Factors (E)* to shape aging-in-place conditions.
+
 
 **1. Public Benefit Coverage & Enrollment**
 
 
 <img width="850" alt="f1_overview1" src="https://github.com/user-attachments/assets/3479aa41-7f82-4a0c-ac0c-6692bd3f492c" />
 
+Across Massachusetts, the vast majority of older adults in all three cohorts rely on Medicare alone (66.1%–70.7%). The share with no enrollment in Medicare, Medicaid, or SNAP is 7.9% among Baby Boomers, 1.9% among the Silent Generation, and 2.2% among the Greatest Generation.
 
-Across the state, the vast majority of older adults in all three cohorts rely on Medicare alone (66%–71%), while only a small minority receive no public assistance at all.
-
-In terms of broader public coverage, dual eligibility for Medicare and Medicaid is substantially more common among older cohorts, accounting for 9.8% of Baby Boomers, 14.9% of the Silent Generation, and nearly one in four individuals (24.1%) in the Greatest Generation. Interestingly, despite having the highest Medicaid enrollment, the Greatest Generation has comparatively lower SNAP participation. The shares enrolled in both Medicare, Medicaid, and SNAP (Triple-Covered, 4.7%) and Medicare and SNAP (2.8%) are lower than those in younger cohorts.
+Dual coverage through Medicare and Medicaid is more common among older cohorts, accounting for 9.8% of Baby Boomers, 14.9% of the Silent Generation, and 24.1% of the Greatest Generation. Interestingly, despite having the highest Medicaid coverage, the Greatest Generation has comparatively lower SNAP participation. The shares with all three forms of coverage (Medicare, Medicaid, and SNAP; Triple-Coverage, 4.7%) and both Medicare and SNAP (2.8%) are lower than those among younger cohorts.
 
 
 **2. Low-Income & Family Support**
@@ -250,12 +240,11 @@ In terms of broader public coverage, dual eligibility for Medicare and Medicaid 
 <img width="850" alt="f2_overview2" src="https://github.com/user-attachments/assets/6cb409e3-02db-468f-8a38-0121a1323f1c" />
 
 
-While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the Federal Poverty Line (FPL), this share is higher in the Silent Generation (28.2%) and reaches nearly one in three (32.8%) in the Greatest Generation.
+While fewer than one in five Baby Boomers (19.3%) live in households below 200% of the Federal Poverty Level (FPL), this share is higher among the Silent Generation (28.2%) and reaches nearly one in three among the Greatest Generation (32.8%).
 
-Among older adults living in households below 200% FPL, those whose support income accounts for more than 70% of their personal income and who have no additional family financial support make up the largest group across all three cohorts. This group represents 48.5% of low-income Baby Boomers, 60.1% of the Silent Generation, and 70.7% of the Greatest Generation.
+Among older adults living in households below 200% FPL, those whose support income accounts for more than 70% of their personal income and who receive no additional family financial support make up the largest group across all three cohorts. This group represents 48.5% of low-income Baby Boomers, 60.1% of the Silent Generation, and 70.7% of the Greatest Generation.
 
-From a family financial cushion perspective, more than a quarter of older adults living in households below 200% FPL in the Baby Boomer and Silent Generation cohorts have additional family income (37.1% and 31.2%, respectively), across all support-income categories. However, this share drops sharply to just 13.9% among older adults in the Greatest Generation.
-
+Meanwhile, among all low-income older adults, regardless of their level of support-income reliance, 37.1% of Baby Boomers and 31.2% of the Silent Generation receive additional family financial support, compared with just 13.9% of the Greatest Generation.
 
 
 **3. Personal Functional Capacity (P) * Personal Financial Security (F)**
@@ -263,7 +252,7 @@ From a family financial cushion perspective, more than a quarter of older adults
 
 <img width="850" alt="f3_fp" src="https://github.com/user-attachments/assets/83817e19-c157-4f07-911b-78df0a65f17f" />
 
-Among community-dwelling older adults living in households below 200% FPL and relying heavily on public support income (more than 70% of personal income), functional limitations are generally more pronounced than statewide cohort averages, particularly for Baby Boomers.
+Among community-dwelling older adults living in households below 200% FPL and relying heavily on support income (more than 70% of personal income), functional limitations are more pronounced than statewide averages among Baby Boomers and the Silent Generation, particularly Baby Boomers.
 
 Among Baby Boomers, 13.8% of the statewide cohort report ADL limitations, compared with 29.4% in the low-income group. The average number of functional limitations is also considerably higher in this group, at 0.75, compared with statewide gender-specific averages of 0.37–0.39.
 
